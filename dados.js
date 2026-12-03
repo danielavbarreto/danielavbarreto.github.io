@@ -657,6 +657,67 @@ const OPORTUNIDADES = [
     revisto: "2026-12-03"
   },
 
+  {
+    id: "current-europe-estagio",
+    titulo: "Estágio em política e investigação energética na currENT Europe",
+    entidade: "currENT Europe, associação de tecnologias de redes elétricas (Bruxelas)",
+    tipo: "estagio", nivel: ["mestrado"], destino: "ue",
+    paraQuem: "Estudantes de mestrado ou recém-diplomados, de preferência em Assuntos Europeus, Ciência Política, Energia ou Economia. Inglês profissional. Tens de poder trabalhar na Bélgica e viver em Bruxelas; há 2 dias por semana de teletrabalho.",
+    apoio: "Estágio remunerado (contrato CIP)",
+    duracao: "6 meses a tempo inteiro, com início previsto em janeiro ou fevereiro de 2027",
+    fecha: "2026-12-11",
+    link: "https://www.currenteurope.eu/news/current-is-hiring-a-new-policy-research-trainee/",
+    revisto: "2026-12-03"
+  },
+  {
+    id: "eurosif-estagio",
+    titulo: "Estágio em finanças sustentáveis no Eurosif",
+    entidade: "Eurosif, Fórum Europeu de Investimento Sustentável (Bruxelas)",
+    tipo: "estagio", nivel: ["licenciado",  "mestrado"], destino: "ue",
+    paraQuem: "Licenciatura ou mestrado em Estudos Europeus, Ciência Política, Finanças, Economia, Gestão, Jornalismo ou Comunicação. Inglês fluente; o francês é uma vantagem. Tens de ter direito a trabalhar na Bélgica.",
+    apoio: "Estágio remunerado (contrato CIP), com regime híbrido",
+    duracao: "6 meses a partir de 1 de fevereiro de 2027, prolongável por mais 6",
+    fecha: "2026-12-14",
+    link: "https://www.eurosif.org/work-with-us/",
+    revisto: "2026-12-03"
+  },
+  {
+    id: "safe-estagio",
+    titulo: "Estágio em assuntos europeus na Safe Food Advocacy Europe (SAFE)",
+    entidade: "Safe Food Advocacy Europe (Bruxelas)",
+    tipo: "estagio", nivel: ["mestrado"], destino: "ue",
+    paraQuem: "Estudantes de mestrado, de preferência em Ciência Política, Direito, Economia ou Estudos Europeus, com acordo de estágio da universidade (de preferência com bolsa, por exemplo Erasmus+). Inglês excelente; o francês é uma vantagem.",
+    apoio: "400 € por mês",
+    duracao: "6 meses, a partir de fevereiro de 2027",
+    fecha: "2027-01-08T12:00+01:00",
+    link: "https://www.safefoodadvocacy.eu/wp-content/uploads/2026/11/SAFE-EU-AFFAIRS-intern-ad-FEBRUARY-2027.pdf",
+    revisto: "2026-12-03"
+  },
+  {
+    id: "compass-lexecon-estagio",
+    titulo: "Estágio em economia da concorrência na Compass Lexecon",
+    entidade: "Compass Lexecon, consultora económica (Bruxelas)",
+    tipo: "estagio", nivel: ["finalista",  "licenciado",  "mestrado",  "doutoramento"], destino: "ue",
+    paraQuem: "Estudantes ou recém-diplomados em Economia (licenciatura no último ano, mestrado ou doutoramento), de preferência com microeconomia, organização industrial ou econometria. Excel ou Stata básico e inglês fluente.",
+    apoio: "Salário competitivo",
+    duracao: "2 a 6 meses",
+    fecha: "2027-01-29",
+    link: "https://fticonsulting.wd108.myworkdayjobs.com/en-US/CompassLexeconCareers/details/Intern---Competition-Practice---Brussels_JR261310",
+    revisto: "2026-12-03"
+  },
+  {
+    id: "entsoe-estagio-juridico",
+    titulo: "Estágio jurídico em direito da energia na ENTSO-E",
+    entidade: "ENTSO-E, rede europeia dos operadores de transporte de eletricidade (Bruxelas)",
+    tipo: "estagio", nivel: ["licenciatura",  "finalista",  "mestrado"], destino: "ue",
+    paraQuem: "Estudantes de Direito a tempo inteiro, de preferência com foco em direito europeu ou da energia, com acordo de estágio da universidade e seguro de saúde. Cidadania da UE ou autorização de residência. Inglês excelente.",
+    apoio: "Até 700 € por mês para despesas de mudança",
+    duracao: "Mínimo de 5 meses",
+    sempreAberto: true,
+    link: "https://careers.entsoe.eu/jobs/7834158-legal-internship-energy-law",
+    revisto: "2026-12-03"
+  },
+
   /* ---------- BOLSAS DE ESTUDO ---------- */
   {
     id: "eiffel",
@@ -892,6 +953,11 @@ const EN_DADOS = {
   "amazon-politicas-publicas": { titulo: "EU public policy internship at Amazon (starting in Q1 2027)", entidade: "Amazon, EU Public Policy team (Brussels)", paraQuem: "Students in the final or penultimate year of a bachelor's or master's in public policy, political science or law. English at C1. Full time.", apoio: "Paid internship, with relocation support", duracao: "6 to 12 months" },
   "fleishmanhillard-estagio": { titulo: "Financial services public affairs internship at FleishmanHillard", entidade: "FleishmanHillard, public affairs consultancy (Brussels)", paraQuem: "Master's students in political science, business or fields with a strong European focus, with an interest in economics and financial services. Excellent English.", apoio: "Paid internship", duracao: "6 months" },
   "disinfolab-estagio": { titulo: "Policy and advocacy internship on disinformation at EU DisinfoLab", entidade: "EU DisinfoLab (Brussels)", paraQuem: "Only for enrolled students, with an internship agreement signed by the university. You need to be in the office at least 3 days a week.", apoio: "Unpaid (under Belgian law)", duracao: "At least 5 months, in 2027" },
+  "current-europe-estagio": { titulo: "Energy policy and research traineeship at currENT Europe", entidade: "currENT Europe, grid technology industry association (Brussels)", paraQuem: "Master's students or recent graduates, preferably in European affairs, political science, energy or economics. Professional English. You must be able to work in Belgium and live in Brussels; 2 days a week from home are possible.", apoio: "Paid traineeship (CIP contract)", duracao: "6 months full time, expected to start in January or February 2027" },
+  "eurosif-estagio": { titulo: "Sustainable finance internship at Eurosif", entidade: "Eurosif, European Sustainable Investment Forum (Brussels)", paraQuem: "A bachelor's or master's degree in European studies, political science, finance, economics, business, journalism or communication. Fluent English; French is an advantage. You must have the right to work in Belgium.", apoio: "Paid internship (CIP contract), hybrid working", duracao: "6 months from 1 February 2027, extendable by another 6" },
+  "safe-estagio": { titulo: "EU affairs internship at Safe Food Advocacy Europe (SAFE)", entidade: "Safe Food Advocacy Europe (Brussels)", paraQuem: "Master's students, preferably in political science, law, economics or European studies, with an internship agreement from the university (ideally with a grant such as Erasmus+). Excellent English; French is an advantage.", apoio: "€400 a month", duracao: "6 months, from February 2027" },
+  "compass-lexecon-estagio": { titulo: "Competition economics internship at Compass Lexecon", entidade: "Compass Lexecon, economic consultancy (Brussels)", paraQuem: "Economics students or recent graduates (final year of a bachelor's, master's or PhD), ideally with microeconomics, industrial organisation or econometrics. Basic Excel or Stata and fluent English.", apoio: "Competitive salary", duracao: "2 to 6 months" },
+  "entsoe-estagio-juridico": { titulo: "Energy law internship at ENTSO-E", entidade: "ENTSO-E, European Network of Transmission System Operators for Electricity (Brussels)", paraQuem: "Full time law students, preferably focused on EU or energy law, with an internship agreement from the university and health insurance. EU citizenship or a residence permit. Excellent English.", apoio: "Up to €700 a month towards relocation costs", duracao: "At least 5 months" },
 };
 
 const ULTIMA_ATUALIZACAO = "2026-12-03";
