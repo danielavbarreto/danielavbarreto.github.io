@@ -537,6 +537,30 @@ const OPORTUNIDADES = [
     revisto: "2026-12-03"
   },
   {
+    id: "strategic-perspectives-estagio",
+    titulo: "Estágio em política industrial e de energia na Strategic Perspectives",
+    entidade: "Strategic Perspectives, think tank (Paris)",
+    tipo: "estagio", nivel: ["mestrado"], destino: "franca",
+    paraQuem: "Estudantes de mestrado em Assuntos Europeus, Políticas Públicas, Energia, Economia ou áreas próximas, como estágio curricular. Inglês excelente. Tens de ter direito a trabalhar em França.",
+    apoio: "1 250 € por mês, mais vales de refeição e apoio ao transporte",
+    duracao: "Consulta o anúncio",
+    quando: "Confirma o prazo na página oficial antes de te candidatares",
+    link: "https://careers.meliorefoundation.org/en/postings/eccbbe79-329a-4dd8-8669-e2846a7f64bc",
+    revisto: "2026-12-10"
+  },
+  {
+    id: "medtech-comunicacao",
+    titulo: "Estágio em comunicação na MedTech Europe",
+    entidade: "MedTech Europe, associação do setor das tecnologias médicas (Bruxelas)",
+    tipo: "estagio", nivel: ["licenciado",  "mestrado"], destino: "ue",
+    paraQuem: "Só para quem já tem o curso concluído e não está ligado a um estágio universitário. Escrita excelente e inglês muito bom. As candidaturas são avaliadas à medida que chegam.",
+    apoio: "Estágio remunerado (contrato CIP), com vales de refeição e transporte pago",
+    duracao: "1 ano a tempo inteiro, a partir de janeiro de 2027",
+    quando: "Confirma o prazo na página oficial antes de te candidatares",
+    link: "https://www.medtecheurope.org/about-us/job-vacancies/",
+    revisto: "2026-12-10"
+  },
+  {
     id: "proxima-fusion-estagio",
     titulo: "Estágio em política internacional na Proxima Fusion",
     entidade: "Proxima Fusion, empresa de energia de fusão (Munique)",
@@ -883,6 +907,8 @@ const EN_DADOS = {
   "seae-genebra": { titulo: "Paid traineeships at the EU Delegation to the UN in Geneva", entidade: "European External Action Service (Geneva)", paraQuem: "A master's degree in international relations, European studies or a field linked to the section, and less than a year of professional experience. Excellent written English; French is a strong advantage. Seven sections, from human rights to health, communication and disarmament.", apoio: "Monthly grant; travel, visa, insurance and accommodation are at your own expense", duracao: "4 to 6 months, from March or April 2027" },
   "eba-regulacao-prudencial": { titulo: "Prudential regulation traineeship at the European Banking Authority (EBA)", entidade: "European Banking Authority (Paris)", paraQuem: "Nationality of an EU country, Iceland, Liechtenstein or Norway. A first degree completed less than 3 years ago, preferably in economics, econometrics, finance or mathematics. English at B2. Apply by email with a Europass CV.", apoio: "€2,096.82 a month", duracao: "6 months, extendable up to 18" },
   "eed-comunicacao": { titulo: "One year communications traineeship at the European Endowment for Democracy", entidade: "European Endowment for Democracy (Brussels)", paraQuem: "A postgraduate degree in communication, international affairs or a related field and 1 to 2 years of communications experience. Near native English. EU nationality or residence in the EU.", apoio: "Around €2,330 to €2,380 gross a month (the notice gives both figures)", duracao: "12 months, from mid February 2027" },
+  "strategic-perspectives-estagio": { titulo: "Industrial and energy policy internship at Strategic Perspectives", entidade: "Strategic Perspectives, think tank (Paris)", paraQuem: "Master's students in European affairs, public policy, energy, economics or related fields, as part of their degree. Excellent English. You must have the right to work in France.", apoio: "€1,250 a month, plus meal vouchers and help with commuting", duracao: "See the vacancy notice", quando: "Check the deadline on the official page before you apply" },
+  "medtech-comunicacao": { titulo: "Communications internship at MedTech Europe", entidade: "MedTech Europe, medical technology trade association (Brussels)", paraQuem: "Only for graduates who are not linked to a university internship. Excellent writing and very good English. Applications are assessed as they arrive.", apoio: "Paid internship (CIP contract), with meal vouchers and public transport paid", duracao: "1 year full time, from January 2027", quando: "Check the deadline on the official page before you apply" },
   "proxima-fusion-estagio": { titulo: "International policy internship at Proxima Fusion", entidade: "Proxima Fusion, fusion energy company (Munich)", paraQuem: "Students or recent graduates in European studies, political science, international relations, law, public policy or economics. A good grasp of EU decision making and professional English. On site in Munich.", apoio: "See the vacancy notice", duracao: "See the vacancy notice" },
   "seae-islandia": { titulo: "Paid traineeship at the EU Delegation to Iceland", entidade: "European External Action Service (Reykjavik)", paraQuem: "A bachelor's degree in international relations, EU affairs, political science, journalism, law or a related field, and less than a year of professional experience. Icelandic is a strong advantage. Apply by email with a Europass CV.", apoio: "Monthly grant; travel, visa, insurance and accommodation are at your own expense", duracao: "Up to 6 months: March to August 2027, or late July 2027 to January 2028" },
   "amazon-politicas-publicas": { titulo: "EU public policy internship at Amazon (starting in Q1 2027)", entidade: "Amazon, EU Public Policy team (Brussels)", paraQuem: "Students in the final or penultimate year of a bachelor's or master's in public policy, political science or law. English at C1. Full time.", apoio: "Paid internship, with relocation support", duracao: "6 to 12 months" },
