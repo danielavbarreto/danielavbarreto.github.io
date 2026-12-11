@@ -646,6 +646,30 @@ const OPORTUNIDADES = [
     revisto: "2026-12-03"
   },
   {
+    id: "cepol-estagios",
+    titulo: "Estágios na CEPOL, a Agência da UE para a Formação Policial (CEPOL/2026/INT/01)",
+    entidade: "CEPOL (Budapeste e Bruxelas)",
+    tipo: "estagio", nivel: ["licenciado", "mestrado"], destino: "ue",
+    paraQuem: "Curso superior concluído (ou formação profissional relevante), inglês B2 ou superior e nacionalidade de um país da UE, de um país associado a Schengen ou de um país candidato. Em princípio, não podes ter trabalhado nem estagiado antes numa instituição ou agência da UE. Há duas vagas: planeamento em Budapeste e relações externas no gabinete de ligação em Bruxelas.",
+    apoio: "Bolsa mensal de 25 % do vencimento base de um funcionário AD 5, escalão 1",
+    duracao: "6 meses, com início a partir de 1 de março de 2027",
+    fecha: "2027-01-04T23:55+01:00",
+    link: "https://www.cepol.europa.eu/work/trainee-2026-int-01",
+    revisto: "2026-12-11"
+  },
+  {
+    id: "wri-financiamento-ue",
+    titulo: "Estágio em financiamento e relações com a UE no WRI Europe",
+    entidade: "World Resources Institute Europe (Haia, Países Baixos)",
+    tipo: "estagio", nivel: ["finalista", "mestrado"], destino: "ue",
+    paraQuem: "Estudantes de Relações Internacionais, Estudos Europeus, Ambiente ou áreas próximas, de preferência em mestrado. Tens de estar inscrito numa universidade ou instituto dos Países Baixos durante todo o estágio.",
+    apoio: "700 € por mês, 32 horas por semana, com algum teletrabalho",
+    duracao: "6 meses, de 15 de março a setembro de 2027",
+    fecha: "2027-01-01",
+    link: "https://www.wri.org/careers/jobs/eu-funding-and-engagement-intern-2026-jr100591",
+    revisto: "2026-12-11"
+  },
+  {
     id: "safe-estagio",
     titulo: "Estágio em assuntos europeus na Safe Food Advocacy Europe (SAFE)",
     entidade: "Safe Food Advocacy Europe (Bruxelas)",
@@ -916,9 +940,11 @@ const EN_DADOS = {
   "disinfolab-estagio": { titulo: "Policy and advocacy internship on disinformation at EU DisinfoLab", entidade: "EU DisinfoLab (Brussels)", paraQuem: "Only for enrolled students, with an internship agreement signed by the university. You need to be in the office at least 3 days a week.", apoio: "Unpaid (under Belgian law)", duracao: "At least 5 months, in 2027" },
   "current-europe-estagio": { titulo: "Energy policy and research traineeship at currENT Europe", entidade: "currENT Europe, grid technology industry association (Brussels)", paraQuem: "Master's students or recent graduates, preferably in European affairs, political science, energy or economics. Professional English. You must be able to work in Belgium and live in Brussels; 2 days a week from home are possible.", apoio: "Paid traineeship (CIP contract)", duracao: "6 months full time, expected to start in January or February 2027" },
   "eurosif-estagio": { titulo: "Sustainable finance internship at Eurosif", entidade: "Eurosif, European Sustainable Investment Forum (Brussels)", paraQuem: "A bachelor's or master's degree in European studies, political science, finance, economics, business, journalism or communication. Fluent English; French is an advantage. You must have the right to work in Belgium.", apoio: "Paid internship (CIP contract), hybrid working", duracao: "6 months from 1 February 2027, extendable by another 6" },
+  "cepol-estagios": { titulo: "Traineeships at CEPOL, the EU Agency for Law Enforcement Training (CEPOL/2026/INT/01)", entidade: "CEPOL (Budapest and Brussels)", paraQuem: "A completed degree (or relevant vocational training), English at B2 or above, and nationality of an EU country, a Schengen associated country or a candidate country. In principle you must not have worked or trained at an EU institution or agency before. There are two places: planning in Budapest and external relations at the Brussels liaison office.", apoio: "Monthly grant of 25% of the basic salary of an AD 5, step 1 official", duracao: "6 months, starting no earlier than 1 March 2027" },
+  "wri-financiamento-ue": { titulo: "EU funding and engagement internship at WRI Europe", entidade: "World Resources Institute Europe (The Hague, Netherlands)", paraQuem: "Students of international relations, European studies, environmental studies or related fields, preferably at master's level. You must be enrolled at a Dutch university or college for the whole internship.", apoio: "€700 a month, 32 hours a week, with some home working", duracao: "6 months, from 15 March to September 2027" },
   "safe-estagio": { titulo: "EU affairs internship at Safe Food Advocacy Europe (SAFE)", entidade: "Safe Food Advocacy Europe (Brussels)", paraQuem: "Master's students, preferably in political science, law, economics or European studies, with an internship agreement from the university (ideally with a grant such as Erasmus+). Excellent English; French is an advantage.", apoio: "€400 a month", duracao: "6 months, from February 2027" },
   "compass-lexecon-estagio": { titulo: "Competition economics internship at Compass Lexecon", entidade: "Compass Lexecon, economic consultancy (Brussels)", paraQuem: "Economics students or recent graduates (final year of a bachelor's, master's or PhD), ideally with microeconomics, industrial organisation or econometrics. Basic Excel or Stata and fluent English.", apoio: "Competitive salary", duracao: "2 to 6 months" },
   "entsoe-estagio-juridico": { titulo: "Energy law internship at ENTSO-E", entidade: "ENTSO-E, European Network of Transmission System Operators for Electricity (Brussels)", paraQuem: "Full time law students, preferably focused on EU or energy law, with an internship agreement from the university and health insurance. EU citizenship or a residence permit. Excellent English.", apoio: "Up to €700 a month towards relocation costs", duracao: "At least 5 months" },
 };
 
-const ULTIMA_ATUALIZACAO = "2026-12-10";
+const ULTIMA_ATUALIZACAO = "2026-12-11";
