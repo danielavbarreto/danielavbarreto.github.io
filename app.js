@@ -50,7 +50,7 @@
     "hero.sobre": "A guide for students in Madeira and Portugal",
     "hero.h1": "Scholarships, traineeships and opportunities to build an international career",
     "hero.lead": "I bring together scholarships, traineeships, volunteering and careers in the European Union and the United Nations in one place, always with a link to the official source.",
-    "hero.b1": "See opportunities", "hero.b2": "See deadlines",
+    "hero.b1": "See opportunities", "hero.b2": "See deadlines", "hero.atual": "Updated on", "hero.vertodos": "See all deadlines →",
     "breve.h": "Closing soon",
     "comecar.h": "Where to start?",
     "comecar.p": "Choose your profile and see the opportunities that make sense for you right now.",
@@ -157,7 +157,7 @@
     const itens = OPORTUNIDADES
       .map((o) => ({ o, f: data(o.fecha, true) }))
       .filter(({ o, f }) => f && f >= AGORA && f <= lim && !(data(o.abre) > AGORA))
-      .sort((a, b) => a.f - b.f).slice(0, 5);
+      .sort((a, b) => a.f - b.f).slice(0, 4);
     const ul = document.getElementById("em-breve");
     if (!itens.length) { ul.innerHTML = `<li>${L.nadaBreve}</li>`; return; }
     ul.innerHTML = itens.map(({ o, f }) => {
@@ -210,18 +210,16 @@
       const e = estado(o);
       const quando = e.fechado ? c(o, "recorrente") : c(o, "quando");
       return `<article class="ficha">
-        <span class="tipo">${L.tipoSing[o.tipo]}</span>
-        <h3>${esc(c(o, "titulo"))}</h3>
-        <p class="entidade">${esc(c(o, "entidade"))}</p>
-        <dl>
-          <dt>${L.paraQuem}</dt><dd>${esc(c(o, "paraQuem"))}</dd>
-          <dt>${L.apoio}</dt><dd>${esc(c(o, "apoio"))}</dd>
-          <dt>${L.duracao}</dt><dd>${esc(c(o, "duracao"))}</dd>
-          ${quando ? `<dt>${L.quando}</dt><dd>${esc(quando)}</dd>` : ""}
-        </dl>
-        ${o.aviso ? `<p class="aviso">${esc(c(o, "aviso"))} <a href="${esc(o.avisoLink)}" ${ext}>${L.avisoFonte}</a></p>` : ""}
-        ${o.artigo ? `<p class="artigo"><a href="${esc(o.artigo)}" ${ext}>${L.artigo}</a></p>` : ""}
-        <div class="rodape-ficha">
+        <div class="ficha-princ">
+          <span class="tipo">${L.tipoSing[o.tipo]}</span>
+          <h3>${esc(c(o, "titulo"))}</h3>
+          <p class="entidade">${esc(c(o, "entidade"))}</p>
+          <p class="factos"><span><b>${L.apoio}:</b> ${esc(c(o, "apoio"))}</span><span><b>${L.duracao}:</b> ${esc(c(o, "duracao"))}</span>${quando ? `<span><b>${L.quando}:</b> ${esc(quando)}</span>` : ""}</p>
+          <details><summary>${L.paraQuem}</summary><p>${esc(c(o, "paraQuem"))}</p></details>
+          ${o.aviso ? `<p class="aviso">${esc(c(o, "aviso"))} <a href="${esc(o.avisoLink)}" ${ext}>${L.avisoFonte}</a></p>` : ""}
+          ${o.artigo ? `<p class="artigo"><a href="${esc(o.artigo)}" ${ext}>${L.artigo}</a></p>` : ""}
+        </div>
+        <div class="ficha-lado">
           <span class="estado ${e.cls}">${e.txt}</span>
           <a class="oficial" href="${esc(o.link)}" ${ext}>${L.oficial}</a>
         </div>
@@ -323,6 +321,7 @@
     if (md && META[LANG].desc) md.content = META[LANG].desc;
     document.querySelectorAll(".lang-op").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === LANG));
     document.getElementById("atualizado").textContent = fmtDia(data(ULTIMA_ATUALIZACAO));
+    const at = document.getElementById("atualizado-topo"); if (at) at.textContent = fmtDia(data(ULTIMA_ATUALIZACAO));
   }
 
   function desenhar() {
