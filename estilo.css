@@ -45,7 +45,7 @@ a { color: var(--azul-2); }
 .menu-btn { display: none; background: none; border: 1px solid var(--ouro); color: #fff; padding: .35rem .8rem; border-radius: 4px; font: inherit; }
 
 /* hero */
-.hero { position: relative; overflow: hidden; color: #fff; padding: 4.5rem 0 4rem; background: linear-gradient(90deg, rgba(11,31,68,.94) 0%, rgba(11,31,68,.85) 50%, rgba(11,31,68,.55) 100%), url("01_portada_madeira.jpg") center 70% / cover no-repeat, var(--azul); }
+.hero { position: relative; overflow: hidden; color: #fff; padding: 4.5rem 0 4rem; background: linear-gradient(90deg, rgba(11,31,68,.86) 0%, rgba(11,31,68,.62) 50%, rgba(11,31,68,.2) 100%), url("portada-estudantes.jpg") center 35% / cover no-repeat, var(--azul); }
 .hero-in { position: relative; max-width: 1100px; margin: 0 auto; padding: 0 16px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.5rem; align-items: center; }
 .hero h1 { color: #fff; font-size: clamp(1.7rem, 4vw, 2.6rem); max-width: 760px; margin: .3rem 0 1rem; }
 .sobretitulo { color: var(--ouro); text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; font-weight: 700; margin: 0; }
@@ -156,7 +156,7 @@ a { color: var(--azul-2); }
   .duas { grid-template-columns: 1fr; gap: 1rem; }
   .mes li { grid-template-columns: 1fr; gap: .1rem; }
   .catalogo { grid-template-columns: 1fr; }
-  .hero { background: linear-gradient(rgba(11,31,68,.86), rgba(11,31,68,.86)), url("01_portada_madeira.jpg") 40% center / cover no-repeat, var(--azul); }
+  .hero { background: linear-gradient(rgba(11,31,68,.72), rgba(11,31,68,.72)), url("portada-estudantes.jpg") 65% center / cover no-repeat, var(--azul); }
 }
 
 /* portada: prazos e data */
@@ -177,3 +177,18 @@ a { color: var(--azul-2); }
 .guia-cartao-txt strong { font-family: var(--serif); color: var(--azul); font-size: 1.2rem; line-height: 1.3; }
 .guia-cartao:hover strong { text-decoration: underline; }
 @media (max-width: 600px) { .guia-cartao { grid-template-columns: 1fr; } .guia-cartao img { aspect-ratio: 16/9; height: auto; } .guia-cartao-txt { padding: 0 1rem 1rem; } }
+
+[data-vista][hidden] { display: none !important; }
+.voltar-inicio { display: inline-block; margin-bottom: 1rem; color: var(--azul); font-weight: 600; text-decoration: none; }
+.voltar-inicio:hover { text-decoration: underline; }
+.privacidade .voltar-inicio { color: inherit; }
+.atalhos { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.atalho { display: flex; flex-direction: column; gap: .4rem; padding: 1.4rem 1.3rem; border: 1px solid var(--linha); border-top: 4px solid var(--ouro); border-radius: 10px; background: #fff; color: var(--texto); text-decoration: none; transition: box-shadow .15s, transform .15s; }
+.atalho strong { font-family: var(--serif); color: var(--azul); font-size: 1.3rem; }
+.atalho span { color: var(--suave); flex: 1; }
+.atalho em { font-style: normal; font-weight: 600; color: var(--azul); }
+.atalho:hover { box-shadow: 0 6px 18px rgba(11,31,68,.12); transform: translateY(-2px); }
+#menu a.ativo { color: var(--ouro); }
+.guia-cartao + .guia-cartao { margin-top: 1rem; }
+.hero-texto { text-shadow: 0 1px 3px rgba(0,0,0,.35); }
+.credito-foto { font-size: .85rem; opacity: .8; }

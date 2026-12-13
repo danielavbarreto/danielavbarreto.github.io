@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="Daniela Barreto: opportunities for students">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://danielavbarreto.com/og-db.jpg">
-  <link rel="stylesheet" href="estilo.css?v=20261213f">
+  <link rel="stylesheet" href="estilo.css?v=20261213g">
 </head>
 <body>
   <a class="saltar" href="#conteudo" data-i18n="saltar">Saltar para o conteúdo</a>
@@ -45,7 +45,7 @@
   <main id="conteudo">
 
     <!-- INÍCIO -->
-    <section id="inicio" class="hero">
+    <section id="inicio" class="hero" data-vista="inicio">
       <div class="hero-in">
         <div class="hero-texto">
         <p class="sobretitulo" data-i18n="hero.sobre">Guia para estudantes da Madeira e de Portugal</p>
@@ -62,8 +62,23 @@
     </section>
 
 
-    <section class="bloco bloco-claro" aria-labelledby="t-comecar">
+
+    <!-- ATALHOS -->
+    <section class="bloco atalhos-bloco" data-vista="inicio" aria-labelledby="t-explora">
       <div class="in">
+        <h2 id="t-explora" data-i18n="atalhos.h">O que procuras?</h2>
+        <div class="atalhos">
+          <a class="atalho" href="#oportunidades"><strong data-i18n="nav.oport">Oportunidades</strong><span id="at-oport"></span><em data-i18n="atalhos.ver">Ver →</em></a>
+          <a class="atalho" href="#prazos"><strong data-i18n="nav.prazos">Prazos</strong><span id="at-prazos"></span><em data-i18n="atalhos.ver">Ver →</em></a>
+          <a class="atalho" href="#guias"><strong data-i18n="nav.guias">Guias</strong><span data-i18n="atalhos.guias">Guias práticos, confirmados nas fontes oficiais.</span><em data-i18n="atalhos.ver">Ver →</em></a>
+          <a class="atalho" href="#carreiras"><strong data-i18n="nav.carr">Carreiras na UE</strong><span data-i18n="atalhos.carr">Concursos EPSO, agentes contratuais e como te preparar.</span><em data-i18n="atalhos.ver">Ver →</em></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="comecar" class="bloco bloco-claro" data-vista="oportunidades" aria-labelledby="t-comecar">
+      <div class="in">
+        <a class="voltar-inicio" href="#inicio" data-i18n="voltar">← Voltar ao início</a>
         <h2 id="t-comecar" data-i18n="comecar.h">Por onde começar?</h2>
         <p class="intro" data-i18n="comecar.p">Escolhe o teu perfil e vê as oportunidades que fazem sentido para ti agora.</p>
         <div class="perfis">
@@ -77,7 +92,7 @@
     </section>
 
     <!-- OPORTUNIDADES -->
-    <section id="oportunidades" class="bloco" aria-labelledby="t-oport">
+    <section id="oportunidades" class="bloco" data-vista="oportunidades" aria-labelledby="t-oport">
       <div class="in">
         <h2 id="t-oport" data-i18n="oport.h">Oportunidades</h2>
         <p class="intro" data-i18n="oport.p">Filtra por tipo, nível e destino. Cada ficha leva-te à página oficial, onde deves confirmar sempre as condições.</p>
@@ -117,8 +132,9 @@
     </section>
 
     <!-- PRAZOS -->
-    <section id="prazos" class="bloco bloco-claro" aria-labelledby="t-prazos">
+    <section id="prazos" class="bloco bloco-claro" data-vista="prazos" aria-labelledby="t-prazos">
       <div class="in">
+        <a class="voltar-inicio" href="#inicio" data-i18n="voltar">← Voltar ao início</a>
         <h2 id="t-prazos" data-i18n="prazos.h">Prazos</h2>
         <p class="intro" data-i18n="prazos.p">Todas as datas, mês a mês. As candidaturas que já fecharam saem sozinhas desta lista. As datas marcadas como <em>previstas</em> ainda não são oficiais.</p>
         <div id="calendario" class="calendario"></div>
@@ -128,8 +144,9 @@
     </section>
 
     <!-- CARREIRAS NA UE -->
-    <section id="carreiras" class="bloco" aria-labelledby="t-carr">
+    <section id="carreiras" class="bloco" data-vista="carreiras" aria-labelledby="t-carr">
       <div class="in">
+        <a class="voltar-inicio" href="#inicio" data-i18n="voltar">← Voltar ao início</a>
         <h2 id="t-carr" data-i18n="nav.carr">Carreiras na UE</h2>
 
         <div class="duas">
@@ -171,8 +188,9 @@
     </section>
 
     <!-- GUIAS -->
-    <section id="guias" class="bloco bloco-claro" aria-labelledby="t-guias">
+    <section id="guias" class="bloco bloco-claro" data-vista="guias" aria-labelledby="t-guias">
       <div class="in">
+        <a class="voltar-inicio" href="#inicio" data-i18n="voltar">← Voltar ao início</a>
         <h2 id="t-guias" data-i18n="nav.guias">Guias</h2>
         <p class="intro" data-i18n="guias.p">Guias práticos, com a informação confirmada nas fontes oficiais.</p>
         <a class="guia-cartao" href="guia-estagios-portugal.html">
@@ -180,6 +198,13 @@
           <span class="guia-cartao-txt">
             <strong data-i18n="guias.1.t">Antes de aceitares um estágio em Portugal</strong>
             <span data-i18n="guias.1.d">O que tem de estar no contrato, quanto tens de receber e que seguro é obrigatório.</span>
+          </span>
+        </a>
+        <a class="guia-cartao" href="guia-tipos-estagio.html">
+          <img src="guia-tipos-foto.jpg" alt="" loading="lazy" width="2000" height="1500">
+          <span class="guia-cartao-txt">
+            <strong data-i18n="guias.2.t">Que tipos de estágio existem?</strong>
+            <span data-i18n="guias.2.d">Curriculares, profissionais, do IEFP, na administração pública, nas Ordens e no estrangeiro.</span>
           </span>
         </a>
       </div>
@@ -207,8 +232,9 @@
     </section>
   </main>
 
-  <section id="privacidade" class="privacidade">
+  <section id="privacidade" class="privacidade" data-vista="privacidade">
     <div class="in">
+        <a class="voltar-inicio" href="#inicio" data-i18n="voltar">← Voltar ao início</a>
       <h2 data-i18n="priv.t">Privacidade</h2>
       <p data-i18n="priv.p1"><strong>Responsável pelo tratamento:</strong> Daniela Barreto, a título pessoal. Contacto: <a href="https://www.linkedin.com/in/danielavbarreto/" target="_blank" rel="noopener">LinkedIn</a>.</p>
       <p data-i18n="priv.p2">Este site não tem formulários, não usa cookies e não te pede dados pessoais. Para saber quantas pessoas o visitam, uso o <a href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">GoatCounter</a>, que guarda apenas totais agregados: páginas vistas, país, navegador, sistema, tamanho do ecrã e página de origem. O GoatCounter não guarda o teu endereço IP: usa-o só em memória, até 8 horas, para não contar a mesma visita duas vezes. Os dados ficam em servidores na Finlândia e na Alemanha.</p>
@@ -222,11 +248,12 @@
       <p data-i18n="rod.1"><strong>Daniela Barreto</strong> · Guia independente de bolsas, estágios e oportunidades internacionais.</p>
       <p data-i18n="rod.2">Página independente, criada a título pessoal: não é um site oficial da EPSO, da União Europeia, das Nações Unidas (incluindo o UNRIC) nem da Universidade da Madeira. Confirma sempre as datas e condições nas páginas oficiais.</p>
       <p><span data-i18n="rod.atual">Última atualização:</span> <span id="atualizado"></span> · <span data-i18n="rod.fonte">Fonte:</span> <a href="https://eu-careers.europa.eu/" target="_blank" rel="noopener">EU Careers</a> · <a href="#privacidade" data-i18n="rod.priv">Privacidade</a></p>
+      <p class="credito-foto"><span data-i18n="rod.foto">Foto da página inicial:</span> Brooke Cagle, Unsplash</p>
     </div>
   </footer>
 
-  <script src="dados.js?v=20261213f"></script>
-  <script src="app.js?v=20261213f"></script>
+  <script src="dados.js?v=20261213g"></script>
+  <script src="app.js?v=20261213g"></script>
   <script data-goatcounter="https://danielavbarreto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

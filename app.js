@@ -46,8 +46,8 @@
 
   const UI_EN = {
     "saltar": "Skip to content",
-    "nav.inicio": "Home", "nav.oport": "Opportunities", "nav.prazos": "Deadlines", "nav.carr": "EU careers", "nav.sobre": "About me", "nav.guias": "Guides",
-    "guias.p": "Practical guides, with information checked against official sources.", "guias.1.t": "Before you accept an internship in Portugal (in Portuguese)", "guias.1.d": "What the contract must include, the minimum you must be paid and which insurance is mandatory.",
+    "nav.inicio": "Home", "nav.oport": "Opportunities", "nav.prazos": "Deadlines", "nav.carr": "EU careers", "nav.sobre": "About me", "nav.guias": "Guides", "voltar": "← Back to home", "atalhos.h": "What are you looking for?", "atalhos.ver": "See →", "atalhos.guias": "Practical guides, checked against official sources.", "atalhos.carr": "EPSO competitions, contract staff and how to prepare.",
+    "guias.p": "Practical guides, with information checked against official sources.", "guias.1.t": "Before you accept an internship in Portugal (in Portuguese)", "guias.1.d": "What the contract must include, the minimum you must be paid and which insurance is mandatory.", "rod.foto": "Home page photo:", "guias.2.t": "What types of internship are there? (in Portuguese)", "guias.2.d": "Curricular, professional, IEFP, public administration, professional bodies and abroad.",
     "hero.sobre": "A guide for students in Madeira and Portugal",
     "hero.h1": "Scholarships, traineeships and opportunities to build an international career",
     "hero.lead": "I bring together scholarships, traineeships, volunteering and careers in the European Union and the United Nations in one place, always with a link to the official source.",
@@ -329,8 +329,30 @@
     const at = document.getElementById("atualizado-topo"); if (at) at.textContent = fmtDia(data(ULTIMA_ATUALIZACAO));
   }
 
+  /* ---------- Atalhos da página inicial ---------- */
+  function atalhos() {
+    const n = OPORTUNIDADES.filter(visivel).length;
+    const lim = new Date(AGORA.getTime() + 30 * DIA);
+    const b = OPORTUNIDADES.filter((o) => { const f = data(o.fecha, true); return f && f >= AGORA && f <= lim && !(data(o.abre) > AGORA); }).length;
+    const a = document.getElementById("at-oport"), p = document.getElementById("at-prazos");
+    if (a) a.textContent = LANG === "en" ? `${n} opportunities, each with a link to the official page.` : `${n} oportunidades, cada uma com ligação à página oficial.`;
+    if (p) p.textContent = LANG === "en" ? (b === 1 ? "1 application closes in the next 30 days." : `${b} applications close in the next 30 days.`) : (b === 1 ? "1 candidatura fecha nos próximos 30 dias." : `${b} candidaturas fecham nos próximos 30 dias.`);
+  }
+
+  /* ---------- Vistas (uma secção de cada vez) ---------- */
+  const VISTAS = ["oportunidades", "prazos", "guias", "carreiras", "privacidade"];
+  function vista() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    const v = VISTAS.includes(h) ? h : "inicio";
+    document.querySelectorAll("[data-vista]").forEach((el) => { el.hidden = el.dataset.vista !== v; });
+    document.querySelectorAll("#menu a").forEach((l) => l.classList.toggle("ativo", l.getAttribute("href") === "#" + v));
+    if (v === "inicio" && h && h !== "inicio") { const el = document.getElementById(h); if (el) { el.scrollIntoView(); return; } }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", vista);
+
   function desenhar() {
-    textosFixos(); emBreve(); chips(); catalogo(); prazos(); previstos(); quiz();
+    textosFixos(); emBreve(); chips(); catalogo(); prazos(); previstos(); quiz(); atalhos();
   }
 
   document.querySelectorAll(".lang-op").forEach((b) => b.addEventListener("click", () => {
@@ -345,5 +367,5 @@
     desenhar();
   }));
 
-  ligarFiltros(); menu(); desenhar();
+  ligarFiltros(); menu(); desenhar(); vista();
 })();
