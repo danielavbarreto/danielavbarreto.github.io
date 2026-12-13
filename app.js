@@ -290,6 +290,14 @@
       ["I can apply to become contract staff at any time of the year.", true, "Reality. The CAST Permanent selection is always open."]
     ]
   };
+  function revelar() {
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.documentElement.classList.add("js-revela");
+    const io = new IntersectionObserver((ents) => ents.forEach((e) => {
+      if (e.isIntersecting || e.boundingClientRect.top < 0) { const el = e.target; el.classList.add("visivel"); io.unobserve(el); setTimeout(() => el.classList.remove("revela", "visivel"), 600); }
+    }), { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    document.querySelectorAll(".bloco h2, .atalho, .guia-cartao, .carr-fig, .percurso, .linha-foto, .sobre-grelha, .sobre-emb, .le-mais").forEach((el) => { el.classList.add("revela"); io.observe(el); });
+  }
   function quiz() {
     const L = t(), Q = QUIZ[LANG], box = document.getElementById("quiz");
     if (!box) return;
@@ -354,6 +362,7 @@
 
   function desenhar() {
     textosFixos(); emBreve(); chips(); catalogo(); prazos(); previstos(); quiz(); atalhos();
+    revelar();
   }
 
   document.querySelectorAll(".lang-op").forEach((b) => b.addEventListener("click", () => {

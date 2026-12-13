@@ -199,3 +199,19 @@ a { color: var(--azul-2); }
 .sobre-grelha h2 { margin-top: 0; }
 .sobre-emb { margin-top: 2.5rem; padding-top: 1.8rem; border-top: 1px solid rgba(255,255,255,.25); }
 @media (max-width: 760px) { .sobre-grelha { grid-template-columns: 1fr; gap: 0; } .sobre-grelha .sobre-foto { max-width: 220px; } }
+
+/* Microinterações subtis */
+.ficha, .guia-cartao, .contacto, .linha-foto img, .btn { transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; }
+.ficha:hover, .guia-cartao:hover, .contacto:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(11,31,68,.12); }
+.btn:hover, .btn:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(11,31,68,.18); filter: brightness(1.05); }
+.btn:active { transform: translateY(0); box-shadow: none; }
+
+/* Aparição suave ao fazer scroll (só com JavaScript ativo) */
+.js-revela .revela { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
+.js-revela .revela.visivel { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ficha, .guia-cartao, .contacto, .linha-foto img, .btn, .atalho { transition: none !important; }
+  .ficha:hover, .guia-cartao:hover, .contacto:hover, .btn:hover, .atalho:hover { transform: none !important; }
+  .js-revela .revela { opacity: 1 !important; transform: none !important; }
+}
