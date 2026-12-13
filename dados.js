@@ -789,12 +789,12 @@ const OPORTUNIDADES = [
     titulo: "Corpo Europeu de Solidariedade",
     entidade: "Comissão Europeia",
     tipo: "voluntariado", nivel: ["todos"], destino: "ue",
-    paraQuem: "Jovens dos 18 aos 30 anos.",
+    paraQuem: "Jovens dos 18 aos 30 anos (até aos 35 no voluntariado de ajuda humanitária). Inscreves-te no portal e as organizações com projetos financiados podem convidar-te. Também podes criar um projeto de solidariedade com outros jovens. Atenção: o programa atual (2021 a 2027) já não inclui estágios nem empregos, só voluntariado e projetos.",
     apoio: "Viagem, alojamento, alimentação, seguro e dinheiro de bolso.",
     duracao: "2 semanas a 12 meses",
     sempreAberto: true,
     link: "https://youth.europa.eu/solidarity_pt",
-    revisto: "2026-11-22"
+    revisto: "2026-12-13"
   },
   {
     id: "unv",
@@ -911,7 +911,7 @@ const EN_DADOS = {
   "la-caixa": { titulo: '"la Caixa" scholarships for postgraduate studies abroad', entidade: '"la Caixa" Foundation', paraQuem: "Portuguese or Spanish nationality. There are 100 scholarships for postgraduate studies at universities in the European Higher Education Area, North America or Asia Pacific.", apoio: "Tuition fees, travel and a monthly allowance (see the call rules).", duracao: "1 to 2 years", recorrente: "Annual call" },
   "erasmus-plus": { titulo: "Erasmus+: study or do a traineeship in another country", entidade: "European Commission · your university's International Relations Office", paraQuem: "Students enrolled in higher education. There are also Erasmus+ traineeships for recent graduates (up to 12 months after finishing your degree).", apoio: "Monthly grant depending on the destination country.", duracao: "2 to 12 months", quando: "The Erasmus+ 2027 call opened on 18 November 2026. You do not apply to the Commission directly: the dates are set by your university (usually at the start of the calendar year). From 2027, the United Kingdom and Switzerland become associated to the programme, provided they meet the conditions of their association agreements." },
   "discovereu": { titulo: "DiscoverEU: a travel pass for young people aged 18", entidade: "European Commission", paraQuem: "Young people aged 18 who are EU citizens or residents. You have to answer a short quiz.", apoio: "A travel pass (mainly by train) and a discount card.", duracao: "Up to 30 days of travel", quando: "Usually two rounds a year: check the dates on the official website" },
-  "corpo-solidariedade": { titulo: "European Solidarity Corps", entidade: "European Commission", paraQuem: "Young people aged 18 to 30.", apoio: "Travel, accommodation, food, insurance and pocket money.", duracao: "2 weeks to 12 months" },
+  "corpo-solidariedade": { titulo: "European Solidarity Corps", entidade: "European Commission", paraQuem: "Young people aged 18 to 30 (up to 35 for humanitarian aid volunteering). You register on the portal and organisations with funded projects can invite you. You can also set up a solidarity project with other young people. Note: the current programme (2021 to 2027) no longer includes traineeships or jobs, only volunteering and projects.", apoio: "Travel, accommodation, food, insurance and pocket money.", duracao: "2 weeks to 12 months" },
   "unv": { titulo: "United Nations Volunteers (UNV)", entidade: "UN Volunteers programme", paraQuem: "There are onsite and online assignments, including assignments for young people (UN Youth Volunteers).", apoio: "Living allowance for onsite assignments.", duracao: "Varies" },
   "eye-2027": { titulo: "European Youth Event 2027 (Strasbourg)", entidade: "European Parliament", paraQuem: "Young people from all over Europe. The event takes place on 18 and 19 June 2027 in Strasbourg.", apoio: "Free to attend. Travel and accommodation are at your own expense (the call for financial support for groups closed on 13 November 2026).", duracao: "2 days", quando: "Registration will be announced on the official website" },
   "embaixadores-eu-careers": { titulo: "EU Careers Ambassador 2027/28", paraQuem: "Students at participating universities. Compulsory training in October 2027; the term runs from 1 October 2027 to 1 October 2028.", apoio: "Training from EPSO and experience in institutional communication.", duracao: "1 academic year", quando: "Selection expected in February and March 2027" },
@@ -947,4 +947,4 @@ const EN_DADOS = {
   "entsoe-estagio-juridico": { titulo: "Energy law internship at ENTSO-E", entidade: "ENTSO-E, European Network of Transmission System Operators for Electricity (Brussels)", paraQuem: "Full time law students, preferably focused on EU or energy law, with an internship agreement from the university and health insurance. EU citizenship or a residence permit. Excellent English.", apoio: "Up to €700 a month towards relocation costs", duracao: "At least 5 months" },
 };
 
-const ULTIMA_ATUALIZACAO = "2026-12-11";
+const ULTIMA_ATUALIZACAO = "2026-12-13";
