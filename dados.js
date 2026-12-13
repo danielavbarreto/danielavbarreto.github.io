@@ -27,6 +27,18 @@
 */
 
 const OPORTUNIDADES = [
+  {
+    id: "saa-estagio",
+    titulo: "Estágio em assuntos públicos e comunicação na Sociedade de Autores Audiovisuais (SAA)",
+    entidade: "Society of Audiovisual Authors (Bruxelas)",
+    tipo: "estagio", nivel: ["mestrado"], destino: "ue",
+    paraQuem: "Estudantes de mestrado em Ciência Política, Estudos Europeus, Media ou Comunicação, com acordo de estágio da universidade. Interesse por direitos de autor, IA e política da UE. Inglês escrito excelente.",
+    apoio: "600 € por mês",
+    duracao: "5 meses (1 de março a 30 de julho de 2027)",
+    fecha: "2027-01-04",
+    link: "https://www.saa-authors.eu/vacancy",
+    revisto: "2026-12-13"
+  },
 
   /* ---------- EMPREGO E CONCURSOS NA UE ---------- */
   {
@@ -343,7 +355,7 @@ const OPORTUNIDADES = [
     entidade: "Provedor de Justiça Europeu (Estrasburgo ou Bruxelas)",
     tipo: "estagio", nivel: ["licenciado", "mestrado"], destino: "ue",
     paraQuem: "Diplomados do ensino superior com interesse no projeto europeu e inglês muito bom. A candidatura é feita em inglês.",
-    apoio: "1 740 € por mês",
+    apoio: "Bolsa mensal de 25% do salário base de um funcionário AD 6, escalão 1",
     duracao: "12 meses, a partir de 1 de setembro",
     abre: "2027-02-01", indicativo: true, quando: "Anúncios previstos para fevereiro de 2027; em 2026, os prazos terminaram em março",
     recorrente: "Uma candidatura por ano, com anúncios normalmente em fevereiro",
@@ -544,20 +556,8 @@ const OPORTUNIDADES = [
     paraQuem: "Estudantes de mestrado em Assuntos Europeus, Políticas Públicas, Energia, Economia ou áreas próximas, como estágio curricular. Inglês excelente. Tens de ter direito a trabalhar em França.",
     apoio: "1 250 € por mês, mais vales de refeição e apoio ao transporte",
     duracao: "Consulta o anúncio",
-    quando: "Confirma o prazo na página oficial antes de te candidatares",
+    fecha: "2026-12-14",
     link: "https://careers.meliorefoundation.org/en/postings/eccbbe79-329a-4dd8-8669-e2846a7f64bc",
-    revisto: "2026-12-10"
-  },
-  {
-    id: "medtech-comunicacao",
-    titulo: "Estágio em comunicação na MedTech Europe",
-    entidade: "MedTech Europe, associação do setor das tecnologias médicas (Bruxelas)",
-    tipo: "estagio", nivel: ["licenciado",  "mestrado"], destino: "ue",
-    paraQuem: "Só para quem já tem o curso concluído e não está ligado a um estágio universitário. Escrita excelente e inglês muito bom. As candidaturas são avaliadas à medida que chegam.",
-    apoio: "Estágio remunerado (contrato CIP), com vales de refeição e transporte pago",
-    duracao: "1 ano a tempo inteiro, a partir de janeiro de 2027",
-    quando: "Confirma o prazo na página oficial antes de te candidatares",
-    link: "https://www.medtecheurope.org/about-us/job-vacancies/",
     revisto: "2026-12-10"
   },
   {
@@ -679,18 +679,6 @@ const OPORTUNIDADES = [
     duracao: "6 meses, a partir de fevereiro de 2027",
     fecha: "2027-01-08T12:00+01:00",
     link: "https://www.safefoodadvocacy.eu/wp-content/uploads/2026/11/SAFE-EU-AFFAIRS-intern-ad-FEBRUARY-2027.pdf",
-    revisto: "2026-12-03"
-  },
-  {
-    id: "compass-lexecon-estagio",
-    titulo: "Estágio em economia da concorrência na Compass Lexecon",
-    entidade: "Compass Lexecon, consultora económica (Bruxelas)",
-    tipo: "estagio", nivel: ["finalista",  "licenciado",  "mestrado",  "doutoramento"], destino: "ue",
-    paraQuem: "Estudantes ou recém-diplomados em Economia (licenciatura no último ano, mestrado ou doutoramento), de preferência com microeconomia, organização industrial ou econometria. Excel ou Stata básico e inglês fluente.",
-    apoio: "Salário competitivo",
-    duracao: "2 a 6 meses",
-    fecha: "2027-01-29",
-    link: "https://fticonsulting.wd108.myworkdayjobs.com/en-US/CompassLexeconCareers/details/Intern---Competition-Practice---Brussels_JR261310",
     revisto: "2026-12-03"
   },
   {
@@ -827,7 +815,7 @@ const OPORTUNIDADES = [
     paraQuem: "Jovens de toda a Europa. O evento é a 18 e 19 de junho de 2027, em Estrasburgo.",
     apoio: "Participação gratuita. Viagem e alojamento por tua conta (a chamada de apoio financeiro para grupos fechou a 13 de novembro de 2026).",
     duracao: "2 dias",
-    quando: "Inscrições anunciadas no site oficial",
+    quando: "As inscrições individuais abrem em fevereiro de 2027",
     link: "https://european-youth-event.europarl.europa.eu/en",
     revisto: "2026-11-22"
   },
@@ -887,6 +875,7 @@ const EPSO_PREVISTOS = [
 /* Textos em inglês britânico de cada oportunidade (pelo id). Só é preciso pôr os campos
    que mudam; o que faltar aparece em português. */
 const EN_DADOS = {
+  "saa-estagio": { titulo: "EU public affairs and communication internship at the Society of Audiovisual Authors (SAA)", entidade: "Society of Audiovisual Authors (Brussels)", paraQuem: "Master's students in political science, European studies, media or communication, with an internship agreement from the university. Interest in copyright, AI and EU policy. Excellent written English.", apoio: "€600 a month", duracao: "5 months (1 March to 30 July 2027)" },
   "tjue-juristas-ad7": { titulo: "Lawyer-linguists (AD7) at the Court of Justice of the EU", entidade: "EPSO · Court of Justice of the EU (Luxembourg)", paraQuem: "Law degree. Target languages: BG, DE, EL, ES, GA, MT, NL and RO (Portuguese is not included).", apoio: "Permanent post as an EU official (grade AD7).", duracao: "Career" },
   "epso-juristas-pt": { titulo: "Lawyer-linguists including Portuguese (EPSO/AD/432/26)", paraQuem: "A completed law degree. You need Portuguese at C2 (native level) and at least two other official EU languages at C1. If your law degree lasted three years, one year of legal experience is also required. There are 25 places for Portuguese.", apoio: "Permanent post as an EU official (grade AD 7) at the European Parliament, the Council or the Commission.", duracao: "Career" },
   "epso-lawyers-1": { titulo: 'EPSO "Lawyers 1" competition (AD 7), 4 fields of law', paraQuem: "Background in law.", apoio: "Permanent post as an EU official.", duracao: "Career", quando: "Expected in January 2027" },
@@ -907,7 +896,7 @@ const EN_DADOS = {
   "bei-estagios": { titulo: "Traineeships at the European Investment Bank (EIB)", entidade: "European Investment Bank (Luxembourg)", paraQuem: "Final-year students and recent graduates with less than one year of professional experience, EU nationality and English and/or French.", apoio: "€2,100 a month (adjusted outside Luxembourg), plus €500 for travel if you live more than 50 km away", duracao: "3 to 5 months", quando: "Two intakes a year, in March and April and in September and October; each is announced about 4 months in advance" },
   "cese-estagios": { titulo: "Traineeships at the European Economic and Social Committee (EESC)", entidade: "EESC (Brussels)", paraQuem: "Higher education graduates (or with 3 years of higher education completed). There are also short traineeships of 1 to 3 months for students.", apoio: "€1,538.88 a month for the long traineeship (spring 2026 rate)", duracao: "5 months (starting 16 February or 16 September)", quando: "Two sessions a year: check the application dates on the EESC website" },
   "cdr-cicero": { titulo: "Cicero traineeships at the European Committee of the Regions", entidade: "European Committee of the Regions (Brussels)", paraQuem: "A full bachelor's degree or at least 3 years of higher education by the deadline, fluency in one EU language and satisfactory English or French. No more than 8 weeks of previous experience in an EU institution.", apoio: "About €1,538 a month", duracao: "5 months (16 September 2027 to 15 February 2028)", recorrente: "Two application rounds a year: 1 July to 1 October (spring session) and 6 January to 31 March (autumn session)" },
-  "provedor-estagios": { titulo: "Traineeships at the European Ombudsman", entidade: "European Ombudsman (Strasbourg or Brussels)", paraQuem: "Higher education graduates with an interest in the European project and very good English. Applications are made in English.", apoio: "€1,740 a month", duracao: "12 months, from 1 September", quando: "Notices expected in February 2027; in 2026, the deadlines were in March", recorrente: "One application round a year, with notices usually in February" },
+  "provedor-estagios": { titulo: "Traineeships at the European Ombudsman", entidade: "European Ombudsman (Strasbourg or Brussels)", paraQuem: "Higher education graduates with an interest in the European project and very good English. Applications are made in English.", apoio: "A monthly grant of 25% of the basic salary of an AD 6, step 1 official", duracao: "12 months, from 1 September", quando: "Notices expected in February 2027; in 2026, the deadlines were in March", recorrente: "One application round a year, with notices usually in February" },
   "blue-book": { titulo: "Blue Book traineeship (European Commission)", entidade: "European Commission, EEAS, EDPS and other EU bodies", paraQuem: "A completed bachelor's degree of at least 3 years, with the diploma in hand when you apply. English, French or German at C1 and another EU language at B2. No more than 6 weeks of previous experience at the EU institutions.", apoio: "Around €1,538 a month (2026 figure)", duracao: "5 months (1 October 2027 to 29 February 2028)", recorrente: "Two application rounds a year: February to March and July to September" },
   "schuman": { titulo: "Schuman traineeships at the European Parliament", entidade: "European Parliament", paraQuem: "Aged 18 or over, nationality of an EU country, a full university degree and the language requirements. You must not have worked or done a traineeship for more than two months at an EU institution.", apoio: "Monthly allowance (varies with the place of assignment).", duracao: "5 months", recorrente: "Two application rounds a year: in May (traineeship from October to February) and in October (traineeship from March to July)" },
   "jpd": { entidade: "European External Action Service", paraQuem: "EU nationals with a master's degree and excellent English and/or French. Applications go through the national authority.", apoio: "€2,500 a month, plus €1,700 a month for accommodation and contributions towards travel and insurance", duracao: "12 months, renewable for another 12", quando: "A call every two years. The last one, for the 2026 to 2028 round, was open in April 2025." },
@@ -922,7 +911,7 @@ const EN_DADOS = {
   "discovereu": { titulo: "DiscoverEU: a travel pass for young people aged 18", entidade: "European Commission", paraQuem: "Young people aged 18 who are EU citizens or residents. You have to answer a short quiz.", apoio: "A travel pass (mainly by train) and a discount card.", duracao: "Up to 30 days of travel", quando: "Usually two rounds a year: check the dates on the official website" },
   "corpo-solidariedade": { titulo: "European Solidarity Corps", entidade: "European Commission", paraQuem: "Young people aged 18 to 30 who live in a participating country. You can volunteer in Portugal or abroad, alone or in a team, in areas such as culture, the environment, health or sport. From 18 to 35, there is also humanitarian aid volunteering in countries outside the EU, with compulsory training.", apoio: "For volunteering: return travel, accommodation, food, insurance and pocket money. You pay nothing to take part.", duracao: "2 weeks to 12 months", passos: ["Register on the European Solidarity Corps portal (from age 17; activities start at 18).", "Apply for opportunities on the portal. Organisations can also contact you if your profile interests them.", "Note: registering does not guarantee a place.", "You can volunteer individually (usually 2 to 12 months), in a team (2 weeks to 2 months) or set up a solidarity project in your country with a group of at least five young people (2 to 12 months, with €630 a month for the project).", "At the end of your volunteering you receive a Youthpass certificate."], gestao: "Erasmus+ Youth/Sport and European Solidarity Corps National Agency, in Braga.", aviso: "The current programme (2021 to 2027) no longer includes traineeships or jobs." },
   "unv": { titulo: "United Nations Volunteers (UNV)", entidade: "UN Volunteers programme", paraQuem: "There are onsite and online assignments, including assignments for young people (UN Youth Volunteers).", apoio: "Living allowance for onsite assignments.", duracao: "Varies" },
-  "eye-2027": { titulo: "European Youth Event 2027 (Strasbourg)", entidade: "European Parliament", paraQuem: "Young people from all over Europe. The event takes place on 18 and 19 June 2027 in Strasbourg.", apoio: "Free to attend. Travel and accommodation are at your own expense (the call for financial support for groups closed on 13 November 2026).", duracao: "2 days", quando: "Registration will be announced on the official website" },
+  "eye-2027": { titulo: "European Youth Event 2027 (Strasbourg)", entidade: "European Parliament", paraQuem: "Young people from all over Europe. The event takes place on 18 and 19 June 2027 in Strasbourg.", apoio: "Free to attend. Travel and accommodation are at your own expense (the call for financial support for groups closed on 13 November 2026).", duracao: "2 days", quando: "Individual registration opens in February 2027" },
   "embaixadores-eu-careers": { titulo: "EU Careers Ambassador 2027/28", paraQuem: "Students at participating universities. Compulsory training in October 2027; the term runs from 1 October 2027 to 1 October 2028.", apoio: "Training from EPSO and experience in institutional communication.", duracao: "1 academic year", quando: "Selection expected in February and March 2027" },
   "eu-academy": { titulo: "EU Academy: free EU courses", entidade: "European Commission", paraQuem: "Anyone. Courses on EU policies, languages, digital skills and more.", aviso: "Updated 24/11/2026: the European Commission has disabled public access to the platform following a cybersecurity incident involving users' personal data. If you have an account, watch out for suspicious emails or messages and do not share personal information with new contacts. Reopening is planned for 14 January 2027, on a new platform where you will need to create a new account.", apoio: "Free, with certificates for many courses.", duracao: "At your own pace" },
   "epso-preparacao": { titulo: "Preparing for EPSO tests", paraQuem: "Anyone preparing for a competition or a contract staff selection.", apoio: "Sample tests, tutorial videos and the Epsy AI assistant, all free of charge.", duracao: "At your own pace" },
@@ -941,7 +930,6 @@ const EN_DADOS = {
   "eba-regulacao-prudencial": { titulo: "Prudential regulation traineeship at the European Banking Authority (EBA)", entidade: "European Banking Authority (Paris)", paraQuem: "Nationality of an EU country, Iceland, Liechtenstein or Norway. A first degree completed less than 3 years ago, preferably in economics, econometrics, finance or mathematics. English at B2. Apply by email with a Europass CV.", apoio: "€2,096.82 a month", duracao: "6 months, extendable up to 18" },
   "eed-comunicacao": { titulo: "One year communications traineeship at the European Endowment for Democracy", entidade: "European Endowment for Democracy (Brussels)", paraQuem: "A postgraduate degree in communication, international affairs or a related field and 1 to 2 years of communications experience. Near native English. EU nationality or residence in the EU.", apoio: "Around €2,330 to €2,380 gross a month (the notice gives both figures)", duracao: "12 months, from mid February 2027" },
   "strategic-perspectives-estagio": { titulo: "Industrial and energy policy internship at Strategic Perspectives", entidade: "Strategic Perspectives, think tank (Paris)", paraQuem: "Master's students in European affairs, public policy, energy, economics or related fields, as part of their degree. Excellent English. You must have the right to work in France.", apoio: "€1,250 a month, plus meal vouchers and help with commuting", duracao: "See the vacancy notice", quando: "Check the deadline on the official page before you apply" },
-  "medtech-comunicacao": { titulo: "Communications internship at MedTech Europe", entidade: "MedTech Europe, medical technology trade association (Brussels)", paraQuem: "Only for graduates who are not linked to a university internship. Excellent writing and very good English. Applications are assessed as they arrive.", apoio: "Paid internship (CIP contract), with meal vouchers and public transport paid", duracao: "1 year full time, from January 2027", quando: "Check the deadline on the official page before you apply" },
   "proxima-fusion-estagio": { titulo: "International policy internship at Proxima Fusion", entidade: "Proxima Fusion, fusion energy company (Munich)", paraQuem: "Students or recent graduates in European studies, political science, international relations, law, public policy or economics. A good grasp of EU decision making and professional English. On site in Munich.", apoio: "See the vacancy notice", duracao: "See the vacancy notice" },
   "seae-islandia": { titulo: "Paid traineeship at the EU Delegation to Iceland", entidade: "European External Action Service (Reykjavik)", paraQuem: "A bachelor's degree in international relations, EU affairs, political science, journalism, law or a related field, and less than a year of professional experience. Icelandic is a strong advantage. Apply by email with a Europass CV.", apoio: "Monthly grant; travel, visa, insurance and accommodation are at your own expense", duracao: "Up to 6 months: March to August 2027, or late July 2027 to January 2028" },
   "amazon-politicas-publicas": { titulo: "EU public policy internship at Amazon (starting in Q1 2027)", entidade: "Amazon, EU Public Policy team (Brussels)", paraQuem: "Students in the final or penultimate year of a bachelor's or master's in public policy, political science or law. English at C1. Full time.", apoio: "Paid internship, with relocation support", duracao: "6 to 12 months" },
@@ -952,7 +940,6 @@ const EN_DADOS = {
   "cepol-estagios": { titulo: "Traineeships at CEPOL, the EU Agency for Law Enforcement Training (CEPOL/2026/INT/01)", entidade: "CEPOL (Budapest and Brussels)", paraQuem: "A completed degree (or relevant vocational training), English at B2 or above, and nationality of an EU country, a Schengen associated country or a candidate country. In principle you must not have worked or trained at an EU institution or agency before. There are two places: planning in Budapest and external relations at the Brussels liaison office.", apoio: "Monthly grant of 25% of the basic salary of an AD 5, step 1 official", duracao: "6 months, starting no earlier than 1 March 2027" },
   "wri-financiamento-ue": { titulo: "EU funding and engagement internship at WRI Europe", entidade: "World Resources Institute Europe (The Hague, Netherlands)", paraQuem: "Students of international relations, European studies, environmental studies or related fields, preferably at master's level. You must be enrolled at a Dutch university or college for the whole internship.", apoio: "€700 a month, 32 hours a week, with some home working", duracao: "6 months, from 15 March to September 2027" },
   "safe-estagio": { titulo: "EU affairs internship at Safe Food Advocacy Europe (SAFE)", entidade: "Safe Food Advocacy Europe (Brussels)", paraQuem: "Master's students, preferably in political science, law, economics or European studies, with an internship agreement from the university (ideally with a grant such as Erasmus+). Excellent English; French is an advantage.", apoio: "€400 a month", duracao: "6 months, from February 2027" },
-  "compass-lexecon-estagio": { titulo: "Competition economics internship at Compass Lexecon", entidade: "Compass Lexecon, economic consultancy (Brussels)", paraQuem: "Economics students or recent graduates (final year of a bachelor's, master's or PhD), ideally with microeconomics, industrial organisation or econometrics. Basic Excel or Stata and fluent English.", apoio: "Competitive salary", duracao: "2 to 6 months" },
   "entsoe-estagio-juridico": { titulo: "Energy law internship at ENTSO-E", entidade: "ENTSO-E, European Network of Transmission System Operators for Electricity (Brussels)", paraQuem: "Full time law students, preferably focused on EU or energy law, with an internship agreement from the university and health insurance. EU citizenship or a residence permit. Excellent English.", apoio: "Up to €700 a month towards relocation costs", duracao: "At least 5 months" },
 };
 
