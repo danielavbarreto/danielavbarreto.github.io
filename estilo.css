@@ -170,3 +170,10 @@ a { color: var(--azul-2); }
 @media (max-width: 760px) {
   .hero-in { grid-template-columns: 1fr; gap: 1.6rem; }
 }
+
+.guia-cartao { display: grid; grid-template-columns: 220px 1fr; gap: 1.2rem; align-items: center; max-width: 760px; background: #fff; border: 1px solid var(--linha); border-radius: 10px; overflow: hidden; text-decoration: none; color: var(--texto); }
+.guia-cartao img { width: 100%; height: 100%; min-height: 140px; object-fit: cover; display: block; }
+.guia-cartao-txt { padding: 1rem 1.2rem 1rem 0; display: flex; flex-direction: column; gap: .35rem; }
+.guia-cartao-txt strong { font-family: var(--serif); color: var(--azul); font-size: 1.2rem; line-height: 1.3; }
+.guia-cartao:hover strong { text-decoration: underline; }
+@media (max-width: 600px) { .guia-cartao { grid-template-columns: 1fr; } .guia-cartao img { aspect-ratio: 16/9; height: auto; } .guia-cartao-txt { padding: 0 1rem 1rem; } }

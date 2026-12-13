@@ -46,7 +46,8 @@
 
   const UI_EN = {
     "saltar": "Skip to content",
-    "nav.inicio": "Home", "nav.oport": "Opportunities", "nav.prazos": "Deadlines", "nav.carr": "EU careers", "nav.sobre": "About me",
+    "nav.inicio": "Home", "nav.oport": "Opportunities", "nav.prazos": "Deadlines", "nav.carr": "EU careers", "nav.sobre": "About me", "nav.guias": "Guides",
+    "guias.p": "Practical guides, with information checked against official sources.", "guias.1.t": "Before you accept an internship in Portugal (in Portuguese)", "guias.1.d": "What the contract must include, the minimum you must be paid and which insurance is mandatory.",
     "hero.sobre": "A guide for students in Madeira and Portugal",
     "hero.h1": "Scholarships, traineeships and opportunities to build an international career",
     "hero.lead": "I bring together scholarships, traineeships, volunteering and careers in the European Union and the United Nations in one place, always with a link to the official source.",
