@@ -210,16 +210,18 @@
       const e = estado(o);
       const quando = e.fechado ? c(o, "recorrente") : c(o, "quando");
       return `<article class="ficha">
-        <div class="ficha-princ">
-          <span class="tipo">${L.tipoSing[o.tipo]}</span>
-          <h3>${esc(c(o, "titulo"))}</h3>
-          <p class="entidade">${esc(c(o, "entidade"))}</p>
-          <p class="factos"><span><b>${L.apoio}:</b> ${esc(c(o, "apoio"))}</span><span><b>${L.duracao}:</b> ${esc(c(o, "duracao"))}</span>${quando ? `<span><b>${L.quando}:</b> ${esc(quando)}</span>` : ""}</p>
-          <details><summary>${L.paraQuem}</summary><p>${esc(c(o, "paraQuem"))}</p></details>
-          ${o.aviso ? `<p class="aviso">${esc(c(o, "aviso"))} <a href="${esc(o.avisoLink)}" ${ext}>${L.avisoFonte}</a></p>` : ""}
-          ${o.artigo ? `<p class="artigo"><a href="${esc(o.artigo)}" ${ext}>${L.artigo}</a></p>` : ""}
-        </div>
-        <div class="ficha-lado">
+        <span class="tipo">${L.tipoSing[o.tipo]}</span>
+        <h3>${esc(c(o, "titulo"))}</h3>
+        <p class="entidade">${esc(c(o, "entidade"))}</p>
+        <dl>
+          <dt>${L.paraQuem}</dt><dd>${esc(c(o, "paraQuem"))}</dd>
+          <dt>${L.apoio}</dt><dd>${esc(c(o, "apoio"))}</dd>
+          <dt>${L.duracao}</dt><dd>${esc(c(o, "duracao"))}</dd>
+          ${quando ? `<dt>${L.quando}</dt><dd>${esc(quando)}</dd>` : ""}
+        </dl>
+        ${o.aviso ? `<p class="aviso">${esc(c(o, "aviso"))} <a href="${esc(o.avisoLink)}" ${ext}>${L.avisoFonte}</a></p>` : ""}
+        ${o.artigo ? `<p class="artigo"><a href="${esc(o.artigo)}" ${ext}>${L.artigo}</a></p>` : ""}
+        <div class="rodape-ficha">
           <span class="estado ${e.cls}">${e.txt}</span>
           <a class="oficial" href="${esc(o.link)}" ${ext}>${L.oficial}</a>
         </div>
