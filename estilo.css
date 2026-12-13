@@ -45,7 +45,7 @@ a { color: var(--azul-2); }
 .menu-btn { display: none; background: none; border: 1px solid var(--ouro); color: #fff; padding: .35rem .8rem; border-radius: 4px; font: inherit; }
 
 /* hero */
-.hero { position: relative; overflow: hidden; background: var(--azul); color: #fff; padding: 4.5rem 0 4rem; }
+.hero { position: relative; overflow: hidden; color: #fff; padding: 4.5rem 0 4rem; background: linear-gradient(90deg, rgba(11,31,68,.94) 0%, rgba(11,31,68,.85) 50%, rgba(11,31,68,.55) 100%), url("01_portada_madeira.jpg") center 70% / cover no-repeat, var(--azul); }
 .hero-in { position: relative; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
 .hero h1 { color: #fff; font-size: clamp(1.7rem, 4vw, 2.6rem); max-width: 760px; margin: .3rem 0 1rem; }
 .sobretitulo { color: var(--ouro); text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; font-weight: 700; margin: 0; }
@@ -154,5 +154,5 @@ a { color: var(--azul-2); }
   .duas { grid-template-columns: 1fr; gap: 1rem; }
   .mes li { grid-template-columns: 1fr; gap: .1rem; }
   .catalogo { grid-template-columns: 1fr; }
-  .circulos { width: 300px; height: 300px; right: -150px; }
+  .hero { background: linear-gradient(rgba(11,31,68,.86), rgba(11,31,68,.86)), url("01_portada_madeira.jpg") 40% center / cover no-repeat, var(--azul); }
 }
