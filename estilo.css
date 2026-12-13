@@ -192,3 +192,5 @@ a { color: var(--azul-2); }
 .guia-cartao + .guia-cartao { margin-top: 1rem; }
 .hero-texto { text-shadow: 0 1px 3px rgba(0,0,0,.35); }
 .credito-foto { font-size: .85rem; opacity: .8; }
+#sobre { background: linear-gradient(rgba(11,31,68,.58), rgba(11,31,68,.58)), url("sobre-fundo.jpg") center 40% / cover no-repeat, var(--azul); }
+#sobre { text-shadow: 0 1px 3px rgba(0,0,0,.45); }
