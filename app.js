@@ -80,7 +80,7 @@
     "carr.cast": "<strong>Contract staff (CAST Permanent):</strong> registration is always open.",
     "lemais.h": "Read more", "lemais.p": "My articles in The EU Briefing, my newsletter on LinkedIn.", "lemais.b": "Subscribe to The EU Briefing",
     "f.texto": "Search", "news.p": "My LinkedIn newsletter on EU careers and digital policy.",
-    "fim.h": "Shall we talk?", "fim.c": "Write to me", "fim.cp": "Do you have a question, or know of an opportunity that is missing here? Message me on LinkedIn.",
+    "fim.h": "Let's talk", "fim.c": "Write to me", "fim.cp": "Do you have a question, or know of an opportunity that is missing here? Message me on LinkedIn.",
     "idx.b": "Scholarships", "idx.e": "Traineeships", "idx.c": "Courses", "idx.m": "Mobility", "idx.ct": "Contact", "idx.aria": "On this page",
     "destaques.h": "Opportunities to explore",
     "destaques.p": "A selection to get you started. Open each one to see who it is for, what you get and the official page.",
