@@ -1041,7 +1041,7 @@ const OPORTUNIDADES = [
     duracao: "3 semanas",
     quando: "Candidaturas internacionais, com as referências incluídas, até 15 de janeiro de 2027 às 23h55 (hora do Pacífico)",
     fecha: "2027-01-15",
-    link: "https://hansenleadershipinstitute.org/faq/",
+    link: "https://hansenleadershipinstitute.org/apply-now/",
     revisto: "2026-12-28"
   },
   {
