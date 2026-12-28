@@ -86,7 +86,7 @@
     "sobre.papel": "Daniela Barreto · EU Careers Student Ambassador · Universidade da Madeira · 2026/27 academic year",
     "sobre.p1": "I believe the opportunities are out there, but they do not always reach the people who need them most. That is why I created this guide.",
     "sobre.p2": "I am in the final year of my degree in Languages and Business Relations at Universidade da Madeira and an EU Careers Student Ambassador. I bring students closer to opportunities in the European institutions: competitions, traineeships and temporary contracts.",
-    "sobre.p3": "I am an intern at the Portuguese Desk of UNRIC, the UN's regional information centre, and I write The EU Briefing newsletter. I speak Spanish, English and Portuguese, and have B1 German. In the future, I want to work on the regulation of artificial intelligence.",
+    "sobre.p3": "I am an intern at the Portuguese Desk of UNRIC, the UN's regional information centre, and I write The EU Briefing newsletter. I speak Spanish, English, Portuguese and German.",
     "sobre.li": "Contact me on LinkedIn",
     "sobre.alt": "Daniela Barreto smiling, sitting at a table",
     "emb.h": "Would you like to be an EU Careers Ambassador?",
