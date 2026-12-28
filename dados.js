@@ -99,7 +99,7 @@ const OPORTUNIDADES = [
     duracao: "Contratos temporários renováveis",
     sempreAberto: true,
     link: "https://selection.eu-careers.europa.eu/en/contract-staff-selection-procedures-always-open-registration",
-    revisto: "2026-11-21"
+    revisto: "2026-12-28"
   },
   {
     id: "temporarios-ue", emPortugal: true,
@@ -297,7 +297,7 @@ const OPORTUNIDADES = [
     abre: "2027-02-01", indicativo: true, quando: "Candidaturas previstas de fevereiro a abril de 2027, para o estágio de outubro de 2027 a fevereiro de 2028",
     recorrente: "Duas candidaturas por ano: de fevereiro a abril e de julho a setembro",
     link: "https://curia.europa.eu/site/jcms/d2_5152/en/",
-    revisto: "2026-11-26"
+    revisto: "2026-12-28"
   },
   {
     id: "bce-estagios",
@@ -407,11 +407,11 @@ const OPORTUNIDADES = [
     tipo: "estagio", nivel: ["finalista", "licenciado", "mestrado"], destino: "ue",
     paraQuem: "Varia por agência.",
     apoio: "Geralmente remunerados.",
-    duracao: "Varia: EMA 10 meses, EUDA até 11, EASA 12, Centro de Tradução 3 a 12 meses",
+    duracao: "Varia: EMA 10 meses, EUDA até 11, EASA 12, Centro de Tradução 6 a 12 meses",
     sempreAberto: true,
     link: "https://eu-careers.europa.eu/en/job-opportunities/traineeships?institution=All",
     artigo: "https://www.linkedin.com/pulse/traineeships-eu-beyond-brussels-map-agencies-many-students-barreto-bpwyc/",
-    revisto: "2026-11-21"
+    revisto: "2026-12-28"
   },
   {
     id: "inov-contacto", emPortugal: true,
@@ -1340,7 +1340,7 @@ const EN_DADOS = {
   "blue-book": { titulo: "Blue Book traineeship (European Commission)", entidade: "European Commission, EEAS, EDPS and other EU bodies", paraQuem: "A completed bachelor's degree of at least 3 years, with the diploma in hand when you apply. English, French or German at C1 and another EU language at B2. No more than 6 weeks of previous experience at the EU institutions.", apoio: "Around €1,538 a month (2026 figure)", duracao: "5 months (1 October 2027 to 29 February 2028)", recorrente: "Two application rounds a year: February to March and July to September" },
   "schuman": { titulo: "Schuman traineeships at the European Parliament", entidade: "European Parliament", paraQuem: "Aged 18 or over, nationality of an EU country, a full university degree and the language requirements. You must not have worked or done a traineeship for more than two months at an EU institution.", apoio: "Monthly allowance (varies with the place of assignment).", duracao: "5 months", recorrente: "Two application rounds a year: in May (traineeship from October to February) and in October (traineeship from March to July)" },
   "jpd": { entidade: "European External Action Service", paraQuem: "EU nationals with a master's degree and excellent English and/or French. Applications go through the national authority.", apoio: "€2,500 a month, plus €1,700 a month for accommodation and contributions towards travel and insurance", duracao: "12 months, renewable for another 12", quando: "A call every two years. The call for the 2026 to 2028 round has closed." },
-  "agencias-estagios": { titulo: "Traineeships at EU agencies and bodies (EBA, ECDC, EMA and others)", entidade: "EU agencies and bodies", paraQuem: "Varies by agency.", apoio: "Usually paid.", duracao: "Varies: EMA 10 months, EUDA up to 11, EASA 12, Translation Centre 3 to 12 months" },
+  "agencias-estagios": { titulo: "Traineeships at EU agencies and bodies (EBA, ECDC, EMA and others)", entidade: "EU agencies and bodies", paraQuem: "Varies by agency.", apoio: "Usually paid.", duracao: "Varies: EMA 10 months, EUDA up to 11, EASA 12, Translation Centre 6 to 12 months" },
   "inov-contacto": { titulo: "INOV Contacto: paid international traineeships", paraQuem: "A completed bachelor's or integrated master's degree, legal residence in Portugal and aged up to 29. You can only take part once.", apoio: "A monthly grant of 2.76 × IAS and a meal allowance. During the phase abroad, also travel, an accommodation allowance and insurance.", duracao: "Varies by edition", quando: "Applications for the 29th edition closed in October 2026. The next edition is announced on the official website." },
   "onu-estagios": { titulo: "United Nations internships", entidade: "UN Secretariat and agencies", paraQuem: "Students or recent graduates. Vacancies are published throughout the year.", apoio: "At the UN Secretariat internships are unpaid; at the agencies it varies.", duracao: "2 to 6 months" },
   "cdt-estagios": { titulo: "Traineeships at the Translation Centre for the Bodies of the EU (2027/28)", entidade: "Translation Centre for the Bodies of the European Union (Luxembourg)", paraQuem: "A bachelor's degree or higher and nationality of an EU country. There are six places: Croatian, Finnish and Swedish language specialists, language technology, translation workflow and the legal and procurement section. There is no Portuguese language specialist place.", apoio: "See the vacancy notice", duracao: "6 to 12 months, in Luxembourg" },
