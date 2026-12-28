@@ -224,3 +224,19 @@ a.lang-op { display: inline-block; text-decoration: none; }
 /* foto no topo de cada ficha do catálogo */
 .ficha { overflow: hidden; }
 .ficha .foto-ficha { display: block; width: calc(100% + 2.8rem); max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: -1.4rem -1.4rem 1.1rem; background: var(--noite-3); }
+
+/* destaques com fotografia na página inicial */
+.destaque { margin-top: 2.8rem; }
+.destaque-topo { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 1.1rem; }
+.destaque-topo h3 { color: var(--creme); font-family: var(--serif); font-size: clamp(1.35rem, 2.2vw, 1.7rem); margin: 0; }
+.destaque-topo a { color: var(--ouro-luz); font-weight: 600; white-space: nowrap; }
+.destaque-grelha { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem 1.3rem; }
+.mini { display: block; color: var(--creme); text-decoration: none; }
+.mini img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 16px; background: var(--noite-3); transition: filter .2s ease; }
+.mini strong { display: block; margin-top: .75rem; font-size: 1.05rem; line-height: 1.3; }
+.mini span { display: block; margin-top: .3rem; color: var(--ouro-luz); font-size: .93rem; }
+.mini:hover img { filter: brightness(1.12); }
+.mini:hover strong, .mini:focus-visible strong { color: var(--ouro-luz); }
+.ficha { scroll-margin-top: 90px; }
+.ficha:focus { outline: 2px solid var(--ouro); outline-offset: 3px; }
+@media (max-width: 760px) { .destaque-grelha { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem .9rem; } .mini strong { font-size: .97rem; } }

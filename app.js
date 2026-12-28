@@ -24,6 +24,7 @@
       nadaBreve: "Nada a fechar nos próximos 30 dias. Espreita os prazos mais abaixo.", hojeAmanha: "Hoje", dias: (d) => d + " dias", ate: "Até ",
       contagem: (n) => n === 1 ? "1 oportunidade" : `${n} oportunidades`,
       artigo: "Lê o meu artigo sobre este tema ↗", avisoFonte: "Aviso oficial da Comissão Europeia ↗", paraQuem: "Para quem", apoio: "O que recebes", duracao: "Duração", quando: "Quando", passos: "Como funciona", gestao: "Quem gere em Portugal", oficial: "Página oficial ↗",
+      todasDe: (n) => `Ver todas (${n}) →`, todosDe: (n) => `Ver todos (${n}) →`,
       semRes: "Não há oportunidades com esta combinação de filtros.", verTodas: "Ver todas as oportunidades",
       calPrev: "Previsto", calAbre: "Abre", calUltimo: "Último dia", calMes: "Durante o mês", badge: "previsto",
       realidade: "Realidade", mito: "Mito", certo: "Certo! ", errado: "Não exatamente. ",
@@ -37,6 +38,7 @@
       nadaBreve: "Nothing closes in the next 30 days. Have a look at the deadlines further down.", hojeAmanha: "Today", dias: (d) => d + " days", ate: "Until ",
       contagem: (n) => n === 1 ? "1 opportunity" : `${n} opportunities`,
       artigo: "Read my article on this topic ↗", avisoFonte: "Official European Commission notice ↗", paraQuem: "Who it is for", apoio: "What you get", duracao: "Duration", quando: "When", passos: "How it works", gestao: "Who runs it in Portugal", oficial: "Official page ↗",
+      todasDe: (n) => `See all (${n}) →`, todosDe: (n) => `See all (${n}) →`,
       semRes: "There are no opportunities matching these filters.", verTodas: "See all opportunities",
       calPrev: "Expected", calAbre: "Opens", calUltimo: "Last day", calMes: "During the month", badge: "expected",
       realidade: "Reality", mito: "Myth", certo: "Correct! ", errado: "Not quite. ",
@@ -77,6 +79,9 @@
     "quiz.h": "Myth or reality?",
     "carr.cast": "<strong>Contract staff (CAST Permanent):</strong> registration is always open.",
     "lemais.h": "Read more", "lemais.p": "My articles in The EU Briefing, my newsletter on LinkedIn.", "lemais.b": "Subscribe to The EU Briefing",
+    "destaques.h": "Opportunities to explore",
+    "destaques.p": "A selection to get you started. Open each one to see who it is for, what you get and the official page.",
+    "destaques.g": "Practical guides", "destaques.gv": "See all (7) →",
     "sobre.nl": "Subscribe to my newsletter",
     "sobre.papel": "Daniela Barreto · EU Careers Student Ambassador · Universidade da Madeira · 2026/27 academic year",
     "sobre.p1": "I believe the opportunities are out there, but they do not always reach the people who need them most. That is why I created this guide.",
@@ -211,7 +216,7 @@
       const quando = e.fechado ? c(o, "recorrente") : c(o, "quando");
       const foto = typeof FOTOS !== "undefined" && FOTOS[o.id];
       const urlFoto = (w) => `https://images.unsplash.com/photo-${foto}?auto=format&amp;fit=crop&amp;w=${w}&amp;h=${Math.round(w * 9 / 16)}&amp;q=70`;
-      return `<article class="ficha">
+      return `<article class="ficha" id="ficha-${o.id}" tabindex="-1">
         ${foto ? `<img class="foto-ficha" src="${urlFoto(480)}" srcset="${urlFoto(480)} 480w, ${urlFoto(800)} 800w" sizes="(max-width: 700px) 92vw, 360px" width="480" height="270" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
         <span class="tipo">${L.tipoSing[o.tipo]}</span>
         <h3>${esc(c(o, "titulo"))}</h3>
@@ -354,20 +359,61 @@
     if (p) p.textContent = LANG === "en" ? (b === 1 ? "1 application closes in the next 30 days." : `${b} applications close in the next 30 days.`) : (b === 1 ? "1 candidatura fecha nos próximos 30 dias." : `${b} candidaturas fecham nos próximos 30 dias.`);
   }
 
+  /* ---------- Destaques com fotografia na página inicial ---------- */
+  const PREFERIDOS = { curso: ["cambridge-ingles", "tv5monde-frances", "harvard-cursos-gratuitos", "santander-ingles-cv"] };
+  function destaques() {
+    const box = document.getElementById("destaques-linhas");
+    if (!box) return;
+    const L = t();
+    box.innerHTML = ["bolsa", "estagio", "curso", "mobilidade"].map((tipo) => {
+      const todos = OPORTUNIDADES.filter(visivel).filter((o) => o.tipo === tipo);
+      const pref = PREFERIDOS[tipo] || [];
+      const peso = (o) => {
+        const e = estado(o), i = pref.indexOf(o.id);
+        if (o.indisponivel) return 9e15;
+        if (i >= 0) return i;
+        if (e.aberto && !o.sempreAberto) return data(o.fecha, true).getTime();
+        return e.cls === "futuro" && o.abre ? 5e15 + data(o.abre).getTime() : 8e15;
+      };
+      const itens = todos.filter((o) => FOTOS[o.id]).sort((a, b) => peso(a) - peso(b)).slice(0, 4);
+      if (!itens.length) return "";
+      const ver = (tipo === "bolsa" || tipo === "mobilidade" ? L.todasDe : L.todosDe)(todos.length);
+      return `<section class="destaque" aria-labelledby="d-${tipo}">
+        <div class="destaque-topo"><h3 id="d-${tipo}">${L.tipos[tipo]}</h3><a href="#tipo-${tipo}" aria-label="${ver.replace(" →", "")}: ${L.tipos[tipo]}">${ver}</a></div>
+        <div class="destaque-grelha">${itens.map((o) => {
+          const u = (w) => `https://images.unsplash.com/photo-${FOTOS[o.id]}?auto=format&amp;fit=crop&amp;w=${w}&amp;h=${Math.round(w * 2 / 3)}&amp;q=70`;
+          return `<a class="mini" href="#ficha-${o.id}"><img src="${u(400)}" srcset="${u(400)} 400w, ${u(720)} 720w" sizes="(max-width: 760px) 45vw, 290px" width="400" height="267" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><strong>${esc(c(o, "titulo"))}</strong><span>${estado(o).txt}</span></a>`;
+        }).join("")}</div>
+      </section>`;
+    }).join("");
+  }
+
   /* ---------- Vistas (uma secção de cada vez) ---------- */
   const VISTAS = ["oportunidades", "prazos", "guias", "carreiras", "privacidade"];
   function vista() {
     const h = decodeURIComponent(location.hash.slice(1));
-    const v = VISTAS.includes(h) ? h : "inicio";
+    const ficha = /^ficha-(.+)$/.exec(h), porTipo = /^tipo-(.+)$/.exec(h);
+    const v = ficha || porTipo ? "oportunidades" : VISTAS.includes(h) ? h : "inicio";
+    if (ficha || porTipo) {
+      filtro.tipo = porTipo && t().tipos[porTipo[1]] ? porTipo[1] : "";
+      filtro.nivel = ""; filtro.destino = ""; filtro.abertas = false;
+      document.getElementById("f-nivel").value = ""; document.getElementById("f-destino").value = ""; document.getElementById("f-abertas").checked = false;
+      chips(); catalogo();
+    }
     document.querySelectorAll("[data-vista]").forEach((el) => { el.hidden = el.dataset.vista !== v; });
     document.querySelectorAll("#menu a").forEach((l) => l.classList.toggle("ativo", l.getAttribute("href") === "#" + v));
+    if (ficha || porTipo) {
+      const el = document.getElementById(ficha ? h : "oportunidades") || document.getElementById("oportunidades");
+      el.scrollIntoView(); if (ficha) el.focus({ preventScroll: true });
+      return;
+    }
     if (v === "inicio" && h && h !== "inicio") { const el = document.getElementById(h); if (el) { el.scrollIntoView(); return; } }
     window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", vista);
 
   function desenhar() {
-    textosFixos(); emBreve(); chips(); catalogo(); prazos(); previstos(); quiz(); atalhos();
+    textosFixos(); emBreve(); chips(); catalogo(); prazos(); previstos(); quiz(); atalhos(); destaques();
     revelar();
   }
 
