@@ -990,6 +990,150 @@ const OPORTUNIDADES = [
     sempreAberto: true,
     link: "https://pll.harvard.edu/catalog/free",
     revisto: "2026-12-28"
+  },
+  {
+    id: "tv5monde-frances",
+    titulo: "Aprender francês com a TV5MONDE",
+    entidade: "TV5MONDE",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem quer aprender ou melhorar o francês, em qualquer nível.",
+    apoio: "Exercícios online gratuitos e treino para o TCF, um teste de conhecimentos de francês.",
+    duracao: "Ao teu ritmo",
+    sempreAberto: true,
+    link: "https://apprendre.tv5monde.com/en",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "dw-alemao",
+    titulo: "Aprender alemão com a Deutsche Welle",
+    entidade: "Deutsche Welle (DW)",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Principiantes e pessoas com mais experiência, do nível A1 ao C1.",
+    apoio: "Cursos gratuitos e materiais com notícias e música para praticares.",
+    duracao: "Ao teu ritmo",
+    sempreAberto: true,
+    link: "https://learngerman.dw.com/en/learn-german/s-9528",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "rai-italiano",
+    titulo: "Italiano para estrangeiros no portal Rai Scuola",
+    entidade: "Rai, a televisão pública italiana",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem quer aprender italiano. Há unidades de níveis como A1, A2 e B2. O portal está em italiano.",
+    apoio: "Unidades de estudo de acesso livre no portal educativo da Rai.",
+    duracao: "Ao teu ritmo",
+    sempreAberto: true,
+    link: "https://www.raiscuola.rai.it/italianoperstranieri",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "minato-japones",
+    titulo: "Cursos online de japonês da Fundação Japão (Minato)",
+    entidade: "The Japan Foundation",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem quer aprender japonês, a começar do zero. Há cursos explicados em inglês e em espanhol, entre outras línguas.",
+    apoio: "Há cursos de autoestudo gratuitos. Confirma o preço na página de cada curso antes de te inscreveres.",
+    duracao: "Ao teu ritmo",
+    sempreAberto: true,
+    link: "https://minato-jf.jp/",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "gclp-chines",
+    titulo: "Aprender chinês na Global Chinese Learning Platform",
+    entidade: "Plataforma sob orientação do Ministério da Educação da China",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem quer aprender chinês, incluindo quem estuda fora da China.",
+    apoio: "Recursos gratuitos, aulas com inteligência artificial e simulações de exames. Confirma as condições na plataforma.",
+    duracao: "Ao teu ritmo",
+    sempreAberto: true,
+    link: "https://global.chinese-learning.cn/",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "ksi-coreano",
+    titulo: "Cursos online de coreano do Instituto King Sejong",
+    entidade: "Online King Sejong Institute",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Estrangeiros que queiram aprender coreano. Há cursos de nível inicial, intermédio e avançado, e também de cultura coreana.",
+    apoio: "Plataforma gratuita, para computador e telemóvel. Os primeiros níveis têm versão em inglês.",
+    duracao: "Varia de curso para curso",
+    sempreAberto: true,
+    link: "https://www.iksi.or.kr/lms/main/about.do",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "cambridge-ingles",
+    titulo: "Praticar inglês com as atividades da Cambridge",
+    entidade: "Cambridge English",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem quer praticar inglês, do nível básico ao proficiente, ou preparar um exame da Cambridge.",
+    apoio: "Atividades gratuitas de gramática, vocabulário, leitura, escrita, audição e oralidade. Podes filtrar por nível e por tempo.",
+    duracao: "Atividades curtas, muitas com menos de 10 minutos",
+    sempreAberto: true,
+    link: "https://www.cambridgeenglish.org/learning-english/activities-for-learners/",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "santander-ingles-cv",
+    titulo: "Inglês para o CV e a procura de emprego (Universidade da Pensilvânia)",
+    entidade: "Santander Open Academy · University of Pennsylvania",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Maiores de 16 anos, de qualquer país. Precisas de um nível intermédio de inglês.",
+    apoio: "Curso gratuito, sem limite de vagas e com certificado no fim.",
+    duracao: "5 horas, ao teu ritmo",
+    fecha: "2027-03-31",
+    link: "https://app.santanderopenacademy.com/es/course/english-essentials-for-professional-growth",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "santander-ingles-entrevistas",
+    titulo: "Inglês para entrevistas e networking (Universidade da Pensilvânia)",
+    entidade: "Santander Open Academy · University of Pennsylvania",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Maiores de 16 anos, de qualquer país e com qualquer nível.",
+    apoio: "Curso gratuito, sem limite de vagas e com certificado no fim.",
+    duracao: "6 horas, ao teu ritmo",
+    fecha: "2027-03-31",
+    link: "https://app.santanderopenacademy.com/es/course/english-fundamentals-successful-networking-interviews",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "santander-marketing-digital",
+    titulo: "Marketing digital (Universidade de Chicago)",
+    entidade: "Santander Open Academy · The University of Chicago",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Maiores de 16 anos, de qualquer país e com qualquer nível. Podes fazer o curso em português, inglês ou espanhol.",
+    apoio: "Curso gratuito, sem limite de vagas e com certificado no fim.",
+    duracao: "8 horas, ao teu ritmo",
+    fecha: "2027-03-31",
+    link: "https://app.santanderopenacademy.com/es/course/digital-marketing",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "stanford-cursos-gratuitos",
+    titulo: "Cursos online gratuitos da Universidade de Stanford",
+    entidade: "Stanford Online",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem quer aprender em áreas como saúde, educação, engenharia, artes e humanidades.",
+    apoio: "Cursos gratuitos dados por docentes de Stanford e especialistas.",
+    duracao: "Varia de curso para curso",
+    sempreAberto: true,
+    link: "https://online.stanford.edu/free-courses",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "stanford-code-in-place",
+    titulo: "Code in Place: introdução à programação em Python",
+    entidade: "Stanford University",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem nunca programou e tem tempo para se dedicar ao curso.",
+    apoio: "Curso online gratuito, com o apoio de professores e certificado.",
+    duracao: "6 semanas, pelo menos 7 horas por semana",
+    quando: "Neste momento podes inscrever-te na lista de interesse, na página oficial.",
+    link: "https://codeinplace.stanford.edu/",
+    revisto: "2026-12-28"
   }
 ];
 
@@ -1008,6 +1152,18 @@ const EPSO_PREVISTOS = [
 /* Fotos das fichas (Unsplash, licença gratuita). Uma foto diferente por oportunidade: id da oportunidade -> código da foto.
    Uma oportunidade sem foto aparece normalmente, só com texto. */
 const FOTOS = {
+  "ksi-coreano": "1678649653438-3b0d6f793f23",
+  "tv5monde-frances": "1762597269801-a4232de6a8f2",
+  "dw-alemao": "1599946347371-68eb71b16afc",
+  "rai-italiano": "1654170480422-685588210ab4",
+  "minato-japones": "1722292838097-505398a61bc2",
+  "gclp-chines": "1584872589930-e99fe5bf4408",
+  "cambridge-ingles": "1623632306901-e509641e7191",
+  "santander-ingles-cv": "1604933762021-54a5858c9832",
+  "santander-ingles-entrevistas": "1758691737278-3af15b37af48",
+  "santander-marketing-digital": "1766985703605-4cc3b4a98e69",
+  "stanford-cursos-gratuitos": "1682795407633-648756ba31dd",
+  "stanford-code-in-place": "1646756089735-487709743361",
   "saa-estagio": "1632187981988-40f3cbaeef5e",
   "epso-juristas-pt": "1693278615140-4523982bae77",
   "epso-lawyers-1": "1589829545856-d10d557cf95f",
@@ -1064,6 +1220,18 @@ const FOTOS = {
 };
 
 const EN_DADOS = {
+  "ksi-coreano": { titulo: "Online Korean courses from the King Sejong Institute", entidade: "Online King Sejong Institute", paraQuem: "Foreign learners who want to learn Korean. There are beginner, intermediate and advanced courses, as well as courses on Korean culture.", apoio: "A free platform for computer and mobile. The first levels are available in English.", duracao: "Varies by course" },
+  "tv5monde-frances": { titulo: "Learn French with TV5MONDE", entidade: "TV5MONDE", paraQuem: "Anyone who wants to learn or improve their French, at any level.", apoio: "Free online exercises and practice for the TCF, a French knowledge test.", duracao: "At your own pace" },
+  "dw-alemao": { titulo: "Learn German with Deutsche Welle", entidade: "Deutsche Welle (DW)", paraQuem: "Beginners and more experienced learners, from A1 to C1.", apoio: "Free courses, plus news and music to practise with.", duracao: "At your own pace" },
+  "rai-italiano": { titulo: "Italian for foreigners on the Rai Scuola portal", entidade: "Rai, Italy's public broadcaster", paraQuem: "Anyone who wants to learn Italian. There are units at levels such as A1, A2 and B2. The portal is in Italian.", apoio: "Open-access study units on Rai's education portal.", duracao: "At your own pace" },
+  "minato-japones": { titulo: "Online Japanese courses from the Japan Foundation (Minato)", entidade: "The Japan Foundation", paraQuem: "Anyone who wants to learn Japanese, including complete beginners. Some courses are taught in English or Spanish, among other languages.", apoio: "Free self-study courses are available. Check the price on each course page before you enrol.", duracao: "At your own pace" },
+  "gclp-chines": { titulo: "Learn Chinese on the Global Chinese Learning Platform", entidade: "Platform guided by China's Ministry of Education", paraQuem: "Anyone who wants to learn Chinese, including learners outside China.", apoio: "Free resources, AI-based lessons and mock exams. Check the conditions on the platform.", duracao: "At your own pace" },
+  "cambridge-ingles": { titulo: "Practise English with Cambridge activities", entidade: "Cambridge English", paraQuem: "Anyone who wants to practise their English, from basic to proficient, or prepare for a Cambridge exam.", apoio: "Free activities for grammar, vocabulary, reading, writing, listening and speaking. You can filter by level and time.", duracao: "Short activities, many under 10 minutes" },
+  "santander-ingles-cv": { titulo: "English for your CV and job search (University of Pennsylvania)", entidade: "Santander Open Academy · University of Pennsylvania", paraQuem: "People over 16, from any country. You need intermediate English.", apoio: "Free course with unlimited places and a certificate at the end.", duracao: "5 hours, at your own pace" },
+  "santander-ingles-entrevistas": { titulo: "English for interviews and networking (University of Pennsylvania)", entidade: "Santander Open Academy · University of Pennsylvania", paraQuem: "People over 16, from any country and at any level.", apoio: "Free course with unlimited places and a certificate at the end.", duracao: "6 hours, at your own pace" },
+  "santander-marketing-digital": { titulo: "Digital marketing (University of Chicago)", entidade: "Santander Open Academy · The University of Chicago", paraQuem: "People over 16, from any country and at any level. The course is available in Portuguese, English and Spanish.", apoio: "Free course with unlimited places and a certificate at the end.", duracao: "8 hours, at your own pace" },
+  "stanford-cursos-gratuitos": { titulo: "Free online courses from Stanford University", entidade: "Stanford Online", paraQuem: "Anyone who wants to learn in areas such as health, education, engineering, arts and the humanities.", apoio: "Free courses taught by Stanford instructors and industry experts.", duracao: "Varies by course" },
+  "stanford-code-in-place": { titulo: "Code in Place: introduction to programming in Python", entidade: "Stanford University", paraQuem: "People who have never programmed and have time to dedicate to the course.", apoio: "Free online course with support from teachers and a certificate.", duracao: "6 weeks, at least 7 hours a week", quando: "You can currently join the interest list on the official page." },
   "la28-voluntariado": { titulo: "Volunteering at the Los Angeles 2028 Olympic and Paralympic Games", entidade: "LA28, the Games organising committee", paraQuem: "People aged 18 or over with good English (reading and writing). You do not need to be a US citizen or a California resident. You must be available for at least 10 shifts of around eight hours.", apoio: "Training for your role. Volunteering is unpaid, and costs such as travel and accommodation are at your own expense.", duracao: "At least 10 shifts, between March and August 2028 (Olympics) or between August and September 2028 (Paralympics)", quando: "Applications are open. The organisers will give at least seven days' notice before they close." },
   "intercambios-juvenis": { titulo: "Erasmus+ youth exchanges", entidade: "European Commission · youth organisations", paraQuem: "Young people aged 13 to 30. To lead a group, you must be at least 18.", apoio: "A grant helps to pay for travel and activity costs. At the end, you receive a Youthpass certificate.", duracao: "5 to 21 days, not counting travel", quando: "You cannot apply on your own: you take part through a youth organisation or an informal group of young people. The National Agency in your country can guide you." },
   "upenn-ingles-carreira": { titulo: "English for Career Development: online course from the University of Pennsylvania", entidade: "University of Pennsylvania, on Coursera (funded by the US Department of State)", paraQuem: "Non-native speakers who want to improve their CV, cover letter and interviews in English. The course follows the job application process used in the United States.", apoio: "The full course is free without a certificate. The certificate is paid, but you can ask Coursera for financial aid.", duracao: "At your own pace" },
