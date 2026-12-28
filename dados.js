@@ -806,6 +806,18 @@ const OPORTUNIDADES = [
     revisto: "2026-12-03"
   },
   {
+    id: "intercambios-juvenis",
+    titulo: "Intercâmbios juvenis Erasmus+",
+    entidade: "Comissão Europeia · organizações de juventude",
+    tipo: "mobilidade", nivel: ["todos"], destino: "ue",
+    paraQuem: "Jovens dos 13 aos 30 anos. Para liderar um grupo, precisas de ter pelo menos 18 anos.",
+    apoio: "Uma bolsa ajuda a pagar a viagem e as despesas das atividades. No fim, recebes o certificado Youthpass.",
+    duracao: "5 a 21 dias, sem contar a viagem",
+    quando: "Não te podes candidatar sozinho: participas através de uma organização de juventude ou de um grupo informal de jovens. A Agência Nacional do teu país pode orientar-te.",
+    link: "https://youth.europa.eu/go-abroad/school-and-youth-exchanges/erasmus-youth-exchanges-all-you-need-know_en",
+    revisto: "2026-12-28"
+  },
+  {
     id: "discovereu",
     titulo: "DiscoverEU: passe de comboio para jovens de 18 anos",
     entidade: "Comissão Europeia",
@@ -851,6 +863,18 @@ const OPORTUNIDADES = [
     sempreAberto: true,
     link: "https://www.unv.org/",
     revisto: "2026-11-22"
+  },
+  {
+    id: "la28-voluntariado",
+    titulo: "Voluntariado nos Jogos Olímpicos e Paralímpicos de Los Angeles 2028",
+    entidade: "LA28, comité organizador dos Jogos",
+    tipo: "voluntariado", nivel: ["todos"], destino: "eua",
+    paraQuem: "Pessoas com 18 anos ou mais e um bom nível de inglês (leitura e escrita). Não precisas de ter nacionalidade dos Estados Unidos nem de residir na Califórnia. Tens de estar disponível para pelo menos 10 turnos de cerca de oito horas.",
+    apoio: "Formação para a função. O voluntariado não é pago e as despesas, como a viagem e o alojamento, ficam por tua conta.",
+    duracao: "Mínimo de 10 turnos, entre março e agosto de 2028 (Olímpicos) ou entre agosto e setembro de 2028 (Paralímpicos)",
+    quando: "Candidaturas abertas. A organização avisa pelo menos sete dias antes de fechar.",
+    link: "https://volunteer.la28.org/en",
+    revisto: "2026-12-28"
   },
 
   /* ---------- EVENTOS E PROGRAMAS PARA JOVENS ---------- */
@@ -942,6 +966,30 @@ const OPORTUNIDADES = [
     sempreAberto: true,
     link: "https://data.europa.eu/en/academy",
     revisto: "2026-12-28"
+  },
+  {
+    id: "upenn-ingles-carreira",
+    titulo: "Inglês para a carreira: curso online da Universidade da Pensilvânia",
+    entidade: "University of Pennsylvania, na Coursera (financiado pelo Departamento de Estado dos EUA)",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem não tem o inglês como língua materna e quer melhorar o CV, a carta de apresentação e as entrevistas em inglês. O curso segue o modelo de candidatura dos Estados Unidos.",
+    apoio: "Curso completo gratuito, sem certificado. O certificado é pago, mas podes pedir apoio financeiro à Coursera.",
+    duracao: "Ao teu ritmo",
+    sempreAberto: true,
+    link: "https://www.coursera.org/learn/careerdevelopment",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "harvard-cursos-gratuitos",
+    titulo: "Cursos online gratuitos da Universidade de Harvard",
+    entidade: "Harvard University",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem quer aprender em inglês sobre áreas como inteligência artificial, ciências sociais, humanidades, programação ou negócios.",
+    apoio: "O catálogo tem um filtro só com os cursos gratuitos. Confirma na página de cada curso o que está incluído.",
+    duracao: "Varia de curso para curso",
+    sempreAberto: true,
+    link: "https://pll.harvard.edu/catalog/free",
+    revisto: "2026-12-28"
   }
 ];
 
@@ -957,7 +1005,69 @@ const EPSO_PREVISTOS = [
 
 /* Textos em inglês britânico de cada oportunidade (pelo id). Só é preciso pôr os campos
    que mudam; o que faltar aparece em português. */
+/* Fotos das fichas (Unsplash, licença gratuita). Uma foto diferente por oportunidade: id da oportunidade -> código da foto.
+   Uma oportunidade sem foto aparece normalmente, só com texto. */
+const FOTOS = {
+  "saa-estagio": "1632187981988-40f3cbaeef5e",
+  "epso-juristas-pt": "1693278615140-4523982bae77",
+  "epso-lawyers-1": "1589829545856-d10d557cf95f",
+  "epso-lawyers-2": "1773266109405-f16de7a838cd",
+  "cast": "1573167507387-6b4b98cb7c13",
+  "temporarios-ue": "1568992687947-868a62a9f521",
+  "milltown-policy-analyst": "1701013694884-a278c7acea5c",
+  "tce-estagios": "1767709043325-df6c0eecb1ec",
+  "conselho-estagios": "1776844061074-170b02d88e01",
+  "tjue-estagios": "1777287649052-3547f837040f",
+  "bce-estagios": "1775127493662-2e0fb1138b9c",
+  "bei-estagios": "1777287651883-44dbbe6072da",
+  "cese-estagios": "1559113202-c916b8e44373",
+  "cdr-cicero": "1575845664732-ee40fdc525a3",
+  "provedor-estagios": "1745058185953-bc569d88e7b0",
+  "blue-book": "1588023269387-596642593881",
+  "schuman": "1578829807172-8876ba9f7e9f",
+  "jpd": "1676559628393-c758954a1153",
+  "agencias-estagios": "1509356843151-3e7d96241e11",
+  "inov-contacto": "1487253031786-9989fcd7bb73",
+  "onu-estagios": "1727221167365-d365e63e7ebc",
+  "proxima-fusion-estagio": "1649609765902-254a227dc960",
+  "seae-islandia": "1606130503037-6a8ef67c9d2d",
+  "amazon-politicas-publicas": "1587293852726-70cdb56c2866",
+  "fleishmanhillard-estagio": "1582124534218-f7bf8b908f2d",
+  "disinfolab-estagio": "1504711434969-e33886168f5c",
+  "cepol-estagios": "1622115469132-124ec9f88fca",
+  "wri-financiamento-ue": "1658295435316-77a44d6b0f67",
+  "safe-estagio": "1557844352-761f2565b576",
+  "entsoe-estagio-juridico": "1552772588-12592fc15a64",
+  "cdt-estagios": "1457369804613-52c61a468e7d",
+  "bce-supervisao-generalista": "1774112168776-1e1f4e2797e5",
+  "bce-supervisao-juridico": "1783252713739-057c8c72c671",
+  "seae-cabo-verde": "1798304504930-6e7df08bcc79",
+  "eiffel": "1499856871958-5b9627545d1a",
+  "erasmus-mundus": "1758270705482-cee87ea98738",
+  "fulbright": "1661693758705-4fa65572bced",
+  "la-caixa": "1758270705067-0d7edee57af0",
+  "erasmus-plus": "1522202176988-66273c2fd55f",
+  "discovereu": "1553540367-566a6d80749b",
+  "corpo-solidariedade": "1758599669199-a858720a9689",
+  "unv": "1758599668186-c47df67d025d",
+  "eye-2027": "1722527139792-2e5dbaa669e7",
+  "embaixadores-cultura": "1648026141711-4837b280524c",
+  "embaixadores-eu-careers": "1606761568499-6d2451b23c66",
+  "eu-academy": "1452830978618-d6feae7d0ffa",
+  "epso-preparacao": "1513258496099-48168024aec0",
+  "mooc-politica-coesao": "1515378960530-7c0da6231fb1",
+  "data-europa-academy": "1460925895917-afdab827c52f",
+  "la28-voluntariado": "1794356246392-eddc62dccb2f",
+  "intercambios-juvenis": "1755396394634-6d3cfb0ea765",
+  "upenn-ingles-carreira": "1698047681432-006d2449c631",
+  "harvard-cursos-gratuitos": "1779111718029-74f262657398"
+};
+
 const EN_DADOS = {
+  "la28-voluntariado": { titulo: "Volunteering at the Los Angeles 2028 Olympic and Paralympic Games", entidade: "LA28, the Games organising committee", paraQuem: "People aged 18 or over with good English (reading and writing). You do not need to be a US citizen or a California resident. You must be available for at least 10 shifts of around eight hours.", apoio: "Training for your role. Volunteering is unpaid, and costs such as travel and accommodation are at your own expense.", duracao: "At least 10 shifts, between March and August 2028 (Olympics) or between August and September 2028 (Paralympics)", quando: "Applications are open. The organisers will give at least seven days' notice before they close." },
+  "intercambios-juvenis": { titulo: "Erasmus+ youth exchanges", entidade: "European Commission · youth organisations", paraQuem: "Young people aged 13 to 30. To lead a group, you must be at least 18.", apoio: "A grant helps to pay for travel and activity costs. At the end, you receive a Youthpass certificate.", duracao: "5 to 21 days, not counting travel", quando: "You cannot apply on your own: you take part through a youth organisation or an informal group of young people. The National Agency in your country can guide you." },
+  "upenn-ingles-carreira": { titulo: "English for Career Development: online course from the University of Pennsylvania", entidade: "University of Pennsylvania, on Coursera (funded by the US Department of State)", paraQuem: "Non-native speakers who want to improve their CV, cover letter and interviews in English. The course follows the job application process used in the United States.", apoio: "The full course is free without a certificate. The certificate is paid, but you can ask Coursera for financial aid.", duracao: "At your own pace" },
+  "harvard-cursos-gratuitos": { titulo: "Free online courses from Harvard University", entidade: "Harvard University", paraQuem: "Anyone who wants to learn in English about areas such as artificial intelligence, social sciences, the humanities, programming or business.", apoio: "The catalogue has a filter that shows only the free courses. Check each course page to see what is included.", duracao: "Varies by course" },
   "saa-estagio": { titulo: "EU public affairs and communication internship at the Society of Audiovisual Authors (SAA)", entidade: "Society of Audiovisual Authors (Brussels)", paraQuem: "Master's students in political science, European studies, media or communication, with an internship agreement from the university. Interest in copyright, AI and EU policy. Excellent written English.", apoio: "€600 a month", duracao: "5 months (1 March to 30 July 2027)" },
   "tjue-juristas-ad7": { titulo: "Lawyer-linguists (AD 7) at the Court of Justice of the EU", entidade: "EPSO · Court of Justice of the EU (Luxembourg)", paraQuem: "Law degree. Target languages: BG, DE, EL, ES, GA, MT, NL and RO (Portuguese is not included).", apoio: "Permanent post as an EU official (grade AD 7).", duracao: "Career" },
   "epso-juristas-pt": { titulo: "Lawyer-linguists including Portuguese (EPSO/AD/432/26)", paraQuem: "A completed law degree. You need Portuguese at C2 (native level) and at least two other official EU languages at C1. If your law degree lasted three years, one year of legal experience is also required. There are 25 places for Portuguese.", apoio: "Permanent post as an EU official (grade AD 7) at the European Parliament, the Council or the Commission.", duracao: "Career" },

@@ -220,3 +220,7 @@ a.lang-op { display: inline-block; text-decoration: none; }
 .guia-topo + .guia, .topo .topo-acoes { gap: .6rem; }
 @media (max-width: 480px) { .topo .topo-acoes .voltar { display: none; } }
 .marca { white-space: nowrap; }
+
+/* foto no topo de cada ficha do catálogo */
+.ficha { overflow: hidden; }
+.ficha .foto-ficha { display: block; width: calc(100% + 2.8rem); max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: -1.4rem -1.4rem 1.1rem; background: var(--noite-3); }
