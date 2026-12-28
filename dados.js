@@ -1149,19 +1149,6 @@ const OPORTUNIDADES = [
     revisto: "2026-12-28"
   },
   {
-    id: "bolsa-local-madeira",
-    titulo: "Bolsa Local do Governo Regional da Madeira 2026/2027",
-    entidade: "Gabinete do Ensino Superior · Governo Regional da Madeira",
-    tipo: "bolsa", nivel: ["licenciatura", "finalista", "mestrado"], destino: "portugal",
-    paraQuem: "Estudantes do ensino superior na Madeira ou em ensino à distância que recebam a bolsa de estudo nacional e tenham feito todo o ensino secundário na Região. O rendimento anual por pessoa do agregado não pode passar de 9600 €. Há exceções, por exemplo para famílias de emigrantes: lê a página oficial.",
-    apoio: "50 € por mês, acumuláveis com outras bolsas.",
-    duracao: "Ano letivo de 2026/2027",
-    quando: "Se o resultado da tua bolsa nacional só sair depois de 15 de janeiro de 2027, ainda te podes candidatar depois dessa data.",
-    fecha: "2027-01-15",
-    link: "https://digital.madeira.gov.pt/ensinosuperior/BolsasRAM/BolsasdoGovernoRegionaldaMadeira/BolsaLocal.aspx",
-    revisto: "2026-12-28"
-  },
-  {
     id: "bolsa-estudo-ies",
     titulo: "Bolsa de estudo para o ensino superior em Portugal 2026/2027",
     entidade: "Instituto para o Ensino Superior (antiga DGES)",
@@ -1205,7 +1192,6 @@ const EPSO_PREVISTOS = [
    Uma oportunidade sem foto aparece normalmente, só com texto. */
 const FOTOS = {
   "bolsa-governo-chines": "1538428494232-9c0d8a3ab403",
-  "bolsa-local-madeira": "1634812274926-0fa6aa941b27",
   "bolsa-estudo-ies": "1697992251532-3e3b197b4722",
   "anda-conhecer-portugal": "1652377621076-f849ab1a2e67",
   "ksi-coreano": "1678649653438-3b0d6f793f23",
@@ -1277,7 +1263,6 @@ const FOTOS = {
 
 const EN_DADOS = {
   "bolsa-governo-chines": { titulo: "Chinese Government Scholarship 2027/2028", entidade: "Embassy of China in Portugal · Study in China", paraQuem: "Portuguese citizens who meet the education, age and language requirements listed on the Study in China portal. You need a pre-admission letter from the Chinese university where you want to study.", apoio: "A scholarship to study at a university in China. Check the portal to see what each type of scholarship covers.", duracao: "Depends on the course", passos: ["Choose a university on the Study in China portal and ask it for a pre-admission letter.", "Fill in the online application in the scholarship system: choose category A and agency number 6201.", "The Embassy reviews applications from 29 January to 28 February 2027.", "The result appears in the same system."] },
-  "bolsa-local-madeira": { titulo: "Madeira Regional Government Local Scholarship 2026/2027", entidade: "Higher Education Office · Regional Government of Madeira", paraQuem: "Higher education students in Madeira or in distance learning who receive the national student grant and completed all of their secondary education in the region. Annual household income per person cannot exceed €9,600. There are exceptions, for example for emigrant families: read the official page.", apoio: "€50 a month, which you can combine with other scholarships.", duracao: "2026/2027 academic year", quando: "If the result of your national grant only comes out after 15 January 2027, you can still apply after that date." },
   "bolsa-estudo-ies": { titulo: "Student grant for higher education in Portugal 2026/2027", entidade: "Instituto para o Ensino Superior (formerly DGES)", paraQuem: "Students at public or private higher education institutions in Portugal who are in financial need. Check the conditions in the regulations.", apoio: "Support with the costs of your degree, usually paid in 10 monthly instalments.", duracao: "Academic year", quando: "The standard deadline was 2 October 2026, but you can still apply until 31 May 2027. The amount is proportional to the months remaining, so apply as early as you can." },
   "anda-conhecer-portugal": { titulo: "ANDA Conhecer Portugal: free train travel and youth hostels", entidade: "CP and Movijovem", paraQuem: "Young people living in Portugal who are aged 18 to 30 in 2026, or who finished secondary school in 2025/2026. You need the Cartão Jovem (European Youth Card) and Chave Móvel Digital.", apoio: "7 days of unlimited train travel and 6 nights in youth hostels, free of charge.", duracao: "To be used by 4 July 2027", quando: "Request your voucher by 31 December 2026. Check on the platform whether vouchers are still available." },
   "ksi-coreano": { titulo: "Online Korean courses from the King Sejong Institute", entidade: "Online King Sejong Institute", paraQuem: "Foreign learners who want to learn Korean. There are beginner, intermediate and advanced courses, as well as courses on Korean culture.", apoio: "A free platform for computer and mobile. The first levels are available in English.", duracao: "Varies by course" },
