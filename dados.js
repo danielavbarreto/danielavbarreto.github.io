@@ -767,6 +767,57 @@ const OPORTUNIDADES = [
     revisto: "2026-11-22"
   },
   {
+    id: "colegio-europa",
+    titulo: "Colégio da Europa 2027/2028, com Bolsas Mário Soares",
+    entidade: "Colégio da Europa (Bruges, Natolin e Tirana) · Ministério dos Negócios Estrangeiros",
+    tipo: "bolsa", nivel: ["licenciado", "mestrado"], destino: "ue",
+    paraQuem: "Portugueses com 240 ECTS, por exemplo uma licenciatura e o primeiro ano de mestrado. Quem só tem uma licenciatura de 180 ECTS também se pode candidatar, se provar que tem outras qualificações na área. Precisas de dominar o inglês e o francês.",
+    apoio: "As Bolsas Mário Soares pagam uma parte ou a totalidade das propinas e do alojamento. Os Governos Regionais dos Açores e da Madeira também têm bolsas próprias para o Colégio.",
+    duracao: "Ano letivo de 2027/2028",
+    passos: ["Escolhe o mestrado e preenche a candidatura online no site do Colégio da Europa.", "Na parte do financiamento, assinala que queres a Bolsa Mário Soares.", "Envia tudo até 13 de janeiro de 2027."],
+    fecha: "2027-01-13T23:59+01:00",
+    link: "https://eurocid.mne.gov.pt/bolsas/bolsas-mario-soares-para-o-colegio-da-europa-2027-2028-dgaemne",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "fulbright-mestrado",
+    titulo: "Bolsa Fulbright para mestrado nos Estados Unidos 2027/2028",
+    entidade: "Comissão Fulbright Portugal",
+    tipo: "bolsa", nivel: ["finalista", "licenciado"], destino: "eua",
+    paraQuem: "Portugueses sem nacionalidade norte-americana que vão fazer o primeiro ano de um mestrado presencial, a tempo inteiro, numa universidade dos Estados Unidos. Precisas de ser admitido no mestrado. Há outras condições sobre residência e vistos: lê a página oficial.",
+    apoio: "Até 40 000 dólares para o primeiro ano, seguro complementar de saúde e acidentes e apoio com o visto.",
+    duracao: "Primeiro ano do mestrado",
+    quando: "Candidatura online, em inglês, até às 23h59 de 15 de janeiro de 2027. São pedidas duas cartas de recomendação.",
+    fecha: "2027-01-15T23:59",
+    link: "https://www.fulbright.pt/bolsas/bolsa-fulbright-para-mestrado/",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "fulbright-investigacao-flad",
+    titulo: "Bolsa Fulbright e FLAD: 4 meses de investigação nos Estados Unidos",
+    entidade: "Comissão Fulbright Portugal · Fundação Luso-Americana para o Desenvolvimento (FLAD)",
+    tipo: "bolsa", nivel: ["mestrado"], destino: "eua",
+    paraQuem: "Portugueses sem nacionalidade norte-americana que estejam a fazer o mestrado em Portugal e tenham um período de investigação previsto no plano de estudos. Precisas da licenciatura concluída, de preferência com média de 14 ou mais, de bons conhecimentos de inglês e do acordo da instituição norte-americana.",
+    apoio: "10 000 dólares para os 4 meses e 1000 dólares para a viagem, além de seguro complementar de saúde e acidentes e apoio com o visto.",
+    duracao: "4 meses seguidos, a partir de 15 de setembro de 2027",
+    fecha: "2027-01-15T23:59",
+    link: "https://www.fulbright.pt/bolsas/bolsa-fulbright-para-investigacao-com-o-apoio-da-flad-fundacao-luso-americana-para-o-desenvolvimento/",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "mit-portugal-estudantes",
+    titulo: "MIT Portugal: investigação no MIT para estudantes de mestrado e doutoramento",
+    entidade: "Programa MIT Portugal, com o apoio da FCT",
+    tipo: "bolsa", nivel: ["mestrado", "doutoramento"], destino: "eua",
+    paraQuem: "Estudantes de mestrado ou doutoramento em Portugal, com nacionalidade portuguesa ou residência permanente no país e bom nível de inglês. Tens de estar inscrito no curso durante toda a estadia e pelo menos mais 30 dias. Também há vagas para investigadores e docentes.",
+    apoio: "2500 € por mês, até 150 € por mês para o seguro de saúde e 1000 € para a viagem.",
+    duracao: "3 a 7 meses, entre 1 de junho e 31 de dezembro de 2027",
+    quando: "Procura e contacta possíveis orientadores no MIT antes de enviares a candidatura. O programa pode ajudar-te nessa procura.",
+    fecha: "2027-01-20T23:59",
+    link: "https://mitportugal.org/calls/2027-call-visiting-students-and-scholars-mit",
+    revisto: "2026-12-28"
+  },
+  {
     id: "fulbright",
     titulo: "Bolsas Fulbright para estudantes portugueses",
     entidade: "Comissão Fulbright Portugal (com a FCT e outros parceiros)",
@@ -774,9 +825,9 @@ const OPORTUNIDADES = [
     paraQuem: "Estudantes, investigadores e professores portugueses. Há bolsas para mestrado, doutoramento e investigação.",
     apoio: "Varia por bolsa.",
     duracao: "Varia por bolsa",
-    quando: "Concurso anual: confirma as datas no site oficial.",
-    link: "https://www.fulbright.pt/",
-    revisto: "2026-11-22"
+    quando: "Concurso anual. A bolsa para mestrado e a bolsa com a FLAD fecham a 15 de janeiro de 2027. Vê as datas das outras no site oficial.",
+    link: "https://www.fulbright.pt/bolsas/",
+    revisto: "2026-12-28"
   },
   {
     id: "la-caixa",
@@ -1191,6 +1242,10 @@ const EPSO_PREVISTOS = [
 /* Fotos das fichas (Unsplash, licença gratuita). Uma foto diferente por oportunidade: id da oportunidade -> código da foto.
    Uma oportunidade sem foto aparece normalmente, só com texto. */
 const FOTOS = {
+  "colegio-europa": "1601961208755-3519c8a31ded",
+  "fulbright-mestrado": "1622397333309-3056849bc70b",
+  "fulbright-investigacao-flad": "1529007196863-d07650a3f0ea",
+  "mit-portugal-estudantes": "1658604520420-7569f9685b69",
   "bolsa-governo-chines": "1538428494232-9c0d8a3ab403",
   "bolsa-estudo-ies": "1697992251532-3e3b197b4722",
   "anda-conhecer-portugal": "1652377621076-f849ab1a2e67",
@@ -1262,6 +1317,10 @@ const FOTOS = {
 };
 
 const EN_DADOS = {
+  "colegio-europa": { titulo: "College of Europe 2027/2028, with Mário Soares scholarships", entidade: "College of Europe (Bruges, Natolin and Tirana) · Portuguese Ministry of Foreign Affairs", paraQuem: "Portuguese citizens with 240 ECTS credits, for example a bachelor's degree and the first year of a master's. If you only have a 180 ECTS bachelor's degree, you can also apply if you show that you have other relevant qualifications. You need a strong command of English and French.", apoio: "Mário Soares scholarships cover part or all of the tuition and accommodation fees. The Regional Governments of the Azores and Madeira also have their own scholarships for the College.", duracao: "2027/2028 academic year", passos: ["Choose a master's programme and fill in the online application on the College of Europe website.", "In the funding section, indicate that you want the Mário Soares scholarship.", "Submit everything by 13 January 2027."] },
+  "fulbright-mestrado": { titulo: "Fulbright scholarship for a master's in the United States 2027/2028", entidade: "Fulbright Commission Portugal", paraQuem: "Portuguese citizens without US nationality who will take the first year of a full-time, in-person master's at a university in the United States. You need to be admitted to the master's. Other residence and visa conditions apply: read the official page.", apoio: "Up to $40,000 for the first year, supplementary health and accident cover, and support with your visa.", duracao: "First year of the master's", quando: "Apply online, in English, by 11.59 pm on 15 January 2027 (Lisbon time). Two letters of recommendation are required." },
+  "fulbright-investigacao-flad": { titulo: "Fulbright and FLAD grant: 4 months of research in the United States", entidade: "Fulbright Commission Portugal · Luso-American Development Foundation (FLAD)", paraQuem: "Portuguese citizens without US nationality who are taking a master's in Portugal that includes a period of research. You need a completed bachelor's degree, preferably with an average of 14 or above, good English and the agreement of the US institution.", apoio: "$10,000 for the 4 months and $1,000 for travel, plus supplementary health and accident cover and support with your visa.", duracao: "4 consecutive months, starting no earlier than 15 September 2027" },
+  "mit-portugal-estudantes": { titulo: "MIT Portugal: research at MIT for master's and PhD students", entidade: "MIT Portugal Program, with support from FCT", paraQuem: "Master's or PhD students in Portugal who have Portuguese nationality or permanent residence in the country and are proficient in English. You must be enrolled in your degree for the whole visit and for at least 30 days afterwards. There are also places for researchers and lecturers.", apoio: "€2,500 a month, up to €150 a month for health insurance and €1,000 for travel.", duracao: "3 to 7 months, between 1 June and 31 December 2027", quando: "Look for potential hosts at MIT and contact them before you apply. The programme can help you with your search." },
   "bolsa-governo-chines": { titulo: "Chinese Government Scholarship 2027/2028", entidade: "Embassy of China in Portugal · Study in China", paraQuem: "Portuguese citizens who meet the education, age and language requirements listed on the Study in China portal. You need a pre-admission letter from the Chinese university where you want to study.", apoio: "A scholarship to study at a university in China. Check the portal to see what each type of scholarship covers.", duracao: "Depends on the course", passos: ["Choose a university on the Study in China portal and ask it for a pre-admission letter.", "Fill in the online application in the scholarship system: choose category A and agency number 6201.", "The Embassy reviews applications from 29 January to 28 February 2027.", "The result appears in the same system."] },
   "bolsa-estudo-ies": { titulo: "Student grant for higher education in Portugal 2026/2027", entidade: "Instituto para o Ensino Superior (formerly DGES)", paraQuem: "Students at public or private higher education institutions in Portugal who are in financial need. Check the conditions in the regulations.", apoio: "Support with the costs of your degree, usually paid in 10 monthly instalments.", duracao: "Academic year", quando: "The standard deadline was 2 October 2026, but you can still apply until 31 May 2027. The amount is proportional to the months remaining, so apply as early as you can." },
   "anda-conhecer-portugal": { titulo: "ANDA Conhecer Portugal: free train travel and youth hostels", entidade: "CP and Movijovem", paraQuem: "Young people living in Portugal who are aged 18 to 30 in 2026, or who finished secondary school in 2025/2026. You need the Cartão Jovem (European Youth Card) and Chave Móvel Digital.", apoio: "7 days of unlimited train travel and 6 nights in youth hostels, free of charge.", duracao: "To be used by 4 July 2027", quando: "Request your voucher by 31 December 2026. Check on the platform whether vouchers are still available." },
@@ -1317,7 +1376,7 @@ const EN_DADOS = {
   "data-europa-academy": { titulo: "data.europa academy: free training on open data", entidade: "European Data Portal (data.europa.eu)", paraQuem: "Anyone who works with or is interested in open data, including students.", apoio: "Free. Monthly webinars and self-paced learning paths, with a certificate at the end of each path.", duracao: "At your own pace" },
   "eiffel": { titulo: "France Excellence Eiffel scholarships", entidade: "French Ministry for Europe and Foreign Affairs · Campus France", paraQuem: "International students aged up to 29 (master's) or 35 (PhD). Only the French university can submit the application. Check the rules to see whether EU citizens are eligible.", apoio: "Monthly allowance and other costs (see the rules).", duracao: "12 to 24 months (master's)", quando: "The university sends the application to Campus France by 6 January 2027. Each university has an earlier internal deadline, so contact yours now." },
   "erasmus-mundus": { titulo: "Erasmus Mundus Joint Masters", entidade: "European Commission (EACEA)", paraQuem: "Graduates from all over the world. Each master's has its own rules and dates, and not all of them offer scholarships.", apoio: "€1,400 a month, for up to 24 months", duracao: "1 to 2 years", quando: "Each master's has its own deadline: check it in the catalogue" },
-  "fulbright": { titulo: "Fulbright scholarships for Portuguese students", entidade: "Fulbright Commission Portugal (with FCT and other partners)", paraQuem: "Portuguese students, researchers and teachers. There are scholarships for master's degrees, PhDs and research.", apoio: "Varies by scholarship.", duracao: "Varies by scholarship", quando: "Annual call: check the dates on the official website." },
+  "fulbright": { titulo: "Fulbright scholarships for Portuguese students", entidade: "Fulbright Commission Portugal (with FCT and other partners)", paraQuem: "Portuguese students, researchers and teachers. There are scholarships for master's degrees, PhDs and research.", apoio: "Varies by scholarship.", duracao: "Varies by scholarship", quando: "Annual call. The master's scholarship and the FLAD grant close on 15 January 2027. Check the dates of the others on the official website." },
   "la-caixa": { titulo: '"la Caixa" scholarships for postgraduate studies abroad', entidade: '"la Caixa" Foundation', paraQuem: "Portuguese or Spanish nationality. There are 100 scholarships for postgraduate studies at universities in the European Higher Education Area, North America or Asia-Pacific.", apoio: "Tuition fees, travel and a monthly allowance (see the call rules).", duracao: "1 to 2 years", recorrente: "Annual call" },
   "erasmus-plus": { titulo: "Erasmus+: study or do a traineeship in another country", entidade: "European Commission · your university's International Relations Office", paraQuem: "Students enrolled in higher education. There are also Erasmus+ traineeships for recent graduates (up to 12 months after finishing your degree).", apoio: "Monthly grant depending on the destination country.", duracao: "2 to 12 months", quando: "The Erasmus+ 2027 call opened on 18 November 2026. You do not apply to the Commission directly: the dates are set by your university (usually at the start of the calendar year). From 2027, the United Kingdom and Switzerland become associated to the programme, provided they meet the conditions of their association agreements." },
   "discovereu": { titulo: "DiscoverEU: a travel pass for young people aged 18", entidade: "European Commission", paraQuem: "Young people aged 18 who are EU citizens or residents. You have to answer a short quiz.", apoio: "A travel pass (mainly by train) and a discount card.", duracao: "Up to 30 days of travel", quando: "The next round is in spring 2027, for people born between 1 July 2008 and 30 June 2009" },
