@@ -244,6 +244,35 @@ a.lang-op { display: inline-block; text-decoration: none; }
 /* pesquisa e newsletter */
 .selects .procura { flex: 1 1 240px; }
 .selects .procura input { font: inherit; width: 100%; box-sizing: border-box; background: var(--noite-3); color: var(--creme); border: 1px solid rgba(243,237,225,.25); border-radius: 12px; padding: .6rem .8rem; color-scheme: dark; }
-.novidades { padding: clamp(2.5rem, 5vw, 4rem) 0; }
-.novidades-in { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; flex-wrap: wrap; }
-.novidades-in .intro { margin-bottom: 0; }
+
+/* índice da página inicial */
+.indice { position: sticky; top: var(--topo-h, 58px); z-index: 40; background: rgba(10, 16, 32, .9); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--traco); }
+.indice-in { position: relative; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); display: flex; gap: 1.9rem; overflow-x: auto; scrollbar-width: none; scroll-behavior: smooth; }
+.indice-in::-webkit-scrollbar { display: none; }
+.indice a { flex: none; padding: .8rem 0 .7rem; border-bottom: 3px solid transparent; color: var(--creme-2); font-size: .97rem; text-decoration: none; transition: color .2s ease, border-color .2s ease; }
+.indice a:hover { color: var(--creme); }
+.indice a[aria-current] { color: var(--ouro-luz); border-bottom-color: var(--ouro); }
+/* somam-se aos 70px de scroll-padding do html */
+.destaque-topo h3 { scroll-margin-top: calc(var(--topo-h, 58px) + 10px); }
+#sobre, #contacto { scroll-margin-top: calc(var(--topo-h, 58px) - 20px); }
+
+/* fecho: contacto e newsletter */
+.fecho { background: var(--noite); }
+.fecho h2 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.05; margin-bottom: 2.2rem; }
+.fecho-grelha { display: grid; grid-template-columns: 1fr 1fr; }
+.fecho-grelha > div { display: flex; flex-direction: column; align-items: flex-start; padding-right: 3rem; }
+.fecho-grelha > div + div { border-left: 1px solid var(--traco); padding: 0 0 0 3rem; }
+.fecho-grelha h3 { color: var(--creme); font-family: var(--serif); font-size: 1.5rem; margin: 0 0 .5rem; }
+.fecho-grelha p { color: var(--creme-2); margin: 0 0 1.5rem; max-width: 40ch; }
+.fecho-grelha .btn { margin-top: auto; }
+@media (max-width: 760px) {
+  .fecho-grelha { grid-template-columns: 1fr; }
+  .fecho-grelha > div { padding: 0 0 2rem; }
+  .fecho-grelha > div + div { border-left: 0; border-top: 1px solid var(--traco); padding: 2rem 0 0; }
+  /* no telemóvel, cada fila desliza para o lado */
+  .destaque-grelha { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; margin: 0 calc(-1 * clamp(16px, 4vw, 48px)); padding: 4px clamp(16px, 4vw, 48px); scroll-padding-left: clamp(16px, 4vw, 48px); }
+  .destaque-grelha::-webkit-scrollbar { display: none; }
+  .destaque-grelha .mini { flex: 0 0 66%; scroll-snap-align: start; }
+  .destaque { margin-top: 3.2rem; }
+}
+@media (prefers-reduced-motion: reduce) { .indice-in { scroll-behavior: auto; } }

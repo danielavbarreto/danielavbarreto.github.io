@@ -79,7 +79,9 @@
     "quiz.h": "Myth or reality?",
     "carr.cast": "<strong>Contract staff (CAST Permanent):</strong> registration is always open.",
     "lemais.h": "Read more", "lemais.p": "My articles in The EU Briefing, my newsletter on LinkedIn.", "lemais.b": "Subscribe to The EU Briefing",
-    "f.texto": "Search", "news.h": "Keep up to date", "news.p": "The EU Briefing: my LinkedIn newsletter on EU careers and digital policy.",
+    "f.texto": "Search", "news.p": "My LinkedIn newsletter on EU careers and digital policy.",
+    "fim.h": "Shall we talk?", "fim.c": "Write to me", "fim.cp": "Do you have a question, or know of an opportunity that is missing here? Message me on LinkedIn.",
+    "idx.b": "Scholarships", "idx.e": "Traineeships", "idx.c": "Courses", "idx.m": "Mobility", "idx.ct": "Contact", "idx.aria": "On this page",
     "destaques.h": "Opportunities to explore",
     "destaques.p": "A selection to get you started. Open each one to see who it is for, what you get and the official page.",
     "destaques.g": "Practical guides", "destaques.gv": "See all (7) →",
@@ -346,6 +348,10 @@
       const en = UI_EN[el.dataset.i18nAlt];
       el.alt = LANG === "en" && en ? en : el.dataset.ptAlt;
     });
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      if (el.dataset.ptAria === undefined) el.dataset.ptAria = el.getAttribute("aria-label");
+      el.setAttribute("aria-label", LANG === "en" ? UI_EN[el.dataset.i18nAria] : el.dataset.ptAria);
+    });
     document.querySelectorAll("[data-href-en]").forEach((el) => {
       if (el.dataset.hrefPt === undefined) el.dataset.hrefPt = el.getAttribute("href");
       el.setAttribute("href", LANG === "en" ? el.dataset.hrefEn : el.dataset.hrefPt);
@@ -422,6 +428,35 @@
   }
   window.addEventListener("hashchange", vista);
 
+  /* ---------- Índice: marca onde estás na página inicial ---------- */
+  function indice() {
+    const nav = document.getElementById("indice"), topo = document.querySelector(".topo");
+    if (!nav || !topo) return;
+    const caixa = nav.querySelector(".indice-in"), links = [...nav.querySelectorAll("a")];
+    let atual = null, marcado = false;
+    const marca = () => {
+      marcado = false;
+      if (nav.hidden) return;
+      const linha = topo.offsetHeight + nav.offsetHeight + 60;
+      const fim = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+      let novo = null;
+      links.forEach((l) => { const el = document.getElementById(l.hash.slice(1)); if (el && el.getBoundingClientRect().top <= linha) novo = l; });
+      if (fim) novo = links[links.length - 1];
+      if (novo === atual) return;
+      atual = novo;
+      links.forEach((l) => { if (l === novo) l.setAttribute("aria-current", "true"); else l.removeAttribute("aria-current"); });
+      if (novo) caixa.scrollTo({ left: novo.offsetLeft - (caixa.clientWidth - novo.offsetWidth) / 2 });
+    };
+    const pede = () => { if (!marcado) { marcado = true; requestAnimationFrame(marca); } };
+    const mede = () => { document.documentElement.style.setProperty("--topo-h", topo.offsetHeight + "px"); pede(); };
+    /* clicar outra vez no mesmo destino também desloca a página */
+    links.forEach((l) => l.addEventListener("click", () => { if (location.hash === l.hash) vista(); }));
+    window.addEventListener("scroll", pede, { passive: true });
+    window.addEventListener("resize", mede);
+    window.addEventListener("hashchange", pede);
+    mede();
+  }
+
   function desenhar() {
     textosFixos(); emBreve(); chips(); catalogo(); prazos(); previstos(); quiz(); atalhos(); destaques();
     revelar();
@@ -439,5 +474,5 @@
     desenhar();
   }));
 
-  ligarFiltros(); menu(); desenhar(); vista();
+  ligarFiltros(); menu(); desenhar(); vista(); indice();
 })();

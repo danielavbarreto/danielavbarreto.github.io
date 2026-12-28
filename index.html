@@ -25,7 +25,7 @@
   <meta property="og:image:alt" content="Daniela Barreto: opportunities for students">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://danielavbarreto.com/og-db.jpg">
-  <link rel="stylesheet" href="estilo.css?v=20261228o">
+  <link rel="stylesheet" href="estilo.css?v=20261228p">
 <style>
 .carr-fig{margin:.6rem 0 1.6rem}.carr-fig img{width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:center 72%;border-radius:10px;display:block}.carr-fig figcaption{font-size:.65rem;color:#8a93a6;margin-top:.35rem;text-align:right}@media(max-width:760px){.carr-fig img{aspect-ratio:16/9}}
 @media(max-width:760px){}
@@ -67,7 +67,7 @@
 .passo{display:grid;grid-template-columns:56px 1fr;align-items:start;text-align:left;column-gap:1rem;row-gap:.1rem}
 .passo-ico{grid-row:1/4}.passo-n{grid-column:2}.passo strong,.passo>span:last-child{grid-column:2}}
 </style>
-  <link rel="stylesheet" href="tema.css?v=20261228o">
+  <link rel="stylesheet" href="tema.css?v=20261228p">
 </head>
 <body>
   <a class="saltar" href="#conteudo" data-i18n="saltar">Saltar para o conteúdo</a>
@@ -110,6 +110,19 @@
 
 
 
+    <!-- ÍNDICE DA PÁGINA INICIAL -->
+    <nav id="indice" class="indice" data-vista="inicio" aria-label="Nesta página" data-i18n-aria="idx.aria">
+      <div class="indice-in">
+        <a href="#d-bolsa" data-i18n="idx.b">Bolsas</a>
+        <a href="#d-estagio" data-i18n="idx.e">Estágios</a>
+        <a href="#d-curso" data-i18n="idx.c">Cursos</a>
+        <a href="#d-mobilidade" data-i18n="idx.m">Mobilidade</a>
+        <a href="#d-guias" data-i18n="nav.guias">Guias</a>
+        <a href="#sobre" data-i18n="nav.sobre">Sobre mim</a>
+        <a href="#contacto" data-i18n="idx.ct">Contacto</a>
+      </div>
+    </nav>
+
     <!-- ATALHOS -->
     <section class="bloco atalhos-bloco" data-vista="inicio" aria-labelledby="t-explora">
       <div class="in">
@@ -138,17 +151,6 @@
             <a class="mini" href="guia-descontos.html" data-href-en="guia-descontos-en.html"><img src="https://images.unsplash.com/photo-1508506656206-cc643b027f0d?auto=format&amp;fit=crop&amp;w=640&amp;h=427&amp;q=75" alt="" loading="lazy" width="640" height="427" referrerpolicy="no-referrer"><strong data-i18n="guias.7.t">Descontos para estudantes</strong></a>
           </div>
         </section>
-      </div>
-    </section>
-
-    <!-- NEWSLETTER -->
-    <section id="novidades" class="bloco novidades" data-vista="inicio" aria-labelledby="t-novidades">
-      <div class="in novidades-in">
-        <div>
-          <h2 id="t-novidades" data-i18n="news.h">Recebe as novidades</h2>
-          <p class="intro" data-i18n="news.p">The EU Briefing: a minha newsletter no LinkedIn sobre carreiras na UE e política digital.</p>
-        </div>
-        <a class="btn btn-ouro" href="https://www.linkedin.com/newsletters/the-eu-briefing-7488264426664566784/" target="_blank" rel="noopener" data-i18n="sobre.nl">Subscrever a minha newsletter</a>
       </div>
     </section>
 
@@ -368,13 +370,31 @@
           <p data-i18n="sobre.p1">Acredito que as oportunidades existem, mas nem sempre chegam a quem mais precisa delas. Foi por isso que criei este guia.</p>
           <p data-i18n="sobre.p2">Sou finalista de Línguas e Relações Empresariais na Universidade da Madeira e Embaixadora EU Careers. Aproximo os estudantes das oportunidades nas instituições europeias: concursos, estágios e contratos temporários.</p>
           <p data-i18n="sobre.p3">Estagio na secção portuguesa do UNRIC, o centro de informação da ONU, e escrevo a newsletter The EU Briefing. Falo espanhol, inglês, português e alemão.</p>
-          <div class="botoes"><a class="btn btn-ouro" href="https://www.linkedin.com/in/danielavbarreto/" target="_blank" rel="noopener" data-i18n="sobre.li">Contacta-me no LinkedIn</a></div>
         </div>
       </div>
         <div class="sobre-emb">
           <h3 data-i18n="emb.h">Queres ser Embaixador/a EU Careers?</h3>
           <p data-i18n="emb.p">Segundo a <a class="link-claro" href="https://selection.eu-careers.europa.eu/en/eu-careers/eu_careers_student_ambassadors" target="_blank" rel="noopener">página oficial da EPSO</a>, a seleção para o ano letivo 2027/28 começa em fevereiro ou março de 2027.</p>
           <p><a class="link-claro" href="https://selection.eu-careers.europa.eu/job-opportunities/eu-careers-student-ambassadors/participating-unversities" target="_blank" rel="noopener" data-i18n="emb.l1">Universidades participantes</a> · <a class="link-claro" href="mailto:EPSO-CAREERS-AMBASSADOR@ec.europa.eu" data-i18n="emb.l2">Contacto da EPSO</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="bloco fecho" data-vista="inicio" aria-labelledby="t-contacto">
+      <div class="in">
+        <h2 id="t-contacto" data-i18n="fim.h">Vamos falar?</h2>
+        <div class="fecho-grelha">
+          <div>
+            <h3 data-i18n="fim.c">Escreve-me</h3>
+            <p data-i18n="fim.cp">Tens uma dúvida ou conheces uma oportunidade que falta aqui? Fala comigo no LinkedIn.</p>
+            <a class="btn btn-ouro" href="https://www.linkedin.com/in/danielavbarreto/" target="_blank" rel="noopener" data-i18n="sobre.li">Contacta-me no LinkedIn</a>
+          </div>
+          <div>
+            <h3>The EU Briefing</h3>
+            <p data-i18n="news.p">A minha newsletter no LinkedIn sobre carreiras na UE e política digital.</p>
+            <a class="btn btn-linha" href="https://www.linkedin.com/newsletters/the-eu-briefing-7488264426664566784/" target="_blank" rel="noopener" data-i18n="sobre.nl">Subscrever a minha newsletter</a>
+          </div>
         </div>
       </div>
     </section>
@@ -400,8 +420,8 @@
     </div>
   </footer>
 
-  <script defer src="dados.js?v=20261228o"></script>
-  <script defer src="app.js?v=20261228o"></script>
+  <script defer src="dados.js?v=20261228p"></script>
+  <script defer src="app.js?v=20261228p"></script>
   <script data-goatcounter="https://danielavbarreto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
