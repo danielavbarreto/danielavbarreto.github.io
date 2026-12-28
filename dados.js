@@ -695,6 +695,54 @@ const OPORTUNIDADES = [
 
   /* ---------- BOLSAS DE ESTUDO ---------- */
   {
+    id: "cdt-estagios",
+    titulo: "Estágios no Centro de Tradução dos Organismos da UE (2027/28)",
+    entidade: "Centro de Tradução dos Organismos da União Europeia (Luxemburgo)",
+    tipo: "estagio", nivel: ["licenciado", "mestrado"], destino: "ue",
+    paraQuem: "Licenciatura ou grau superior e nacionalidade de um país da UE. São seis vagas: especialista de língua croata, finlandesa e sueca, tecnologia da linguagem, gestão do fluxo de tradução e secção jurídica e de contratação pública. Não há vaga de especialista de língua portuguesa.",
+    apoio: "Consulta o anúncio",
+    duracao: "6 a 12 meses, no Luxemburgo",
+    fecha: "2027-01-20T00:00+01:00",
+    link: "https://eu-careers.europa.eu/jobs/traineeship-positions_en",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "bce-supervisao-generalista",
+    titulo: "Estágios em supervisão bancária no BCE: perfil generalista",
+    entidade: "Banco Central Europeu (Frankfurt)",
+    tipo: "estagio", nivel: ["licenciado", "mestrado"], destino: "ue",
+    paraQuem: "Nacionalidade da UE e licenciatura (ou 180 créditos ECTS até ao fim do prazo) em Economia, Finanças, Gestão, Ciência Política, Relações Internacionais, Estudos Europeus, Administração Pública ou área próxima, com conhecimentos de banca, finanças ou regulação financeira. Inglês C1 e outra língua da UE em B1.",
+    apoio: "1\u00a0170 € por mês, mais subsídio de alojamento",
+    duracao: "6 meses, prolongável até 12, com início entre abril e outubro de 2027",
+    fecha: "2027-01-11",
+    link: "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Generalist-profile/15693",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "bce-supervisao-juridico",
+    titulo: "Estágios em supervisão bancária no BCE: perfil jurídico",
+    entidade: "Banco Central Europeu (Frankfurt)",
+    tipo: "estagio", nivel: ["licenciado", "mestrado"], destino: "ue",
+    paraQuem: "Nacionalidade da UE e licenciatura em Direito (ou 180 créditos ECTS até ao fim do prazo), com conhecimentos de banca, finanças, supervisão bancária ou regulação financeira. Inglês C1 e outra língua da UE em B1.",
+    apoio: "1\u00a0170 € por mês, mais subsídio de alojamento",
+    duracao: "6 meses, prolongável até 12, com início entre abril e outubro de 2027",
+    fecha: "2027-01-11",
+    link: "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Legal-profile/15696",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "seae-cabo-verde",
+    titulo: "Estágios remunerados na secção política, de imprensa e informação da Delegação da UE em Cabo Verde",
+    entidade: "Serviço Europeu para a Ação Externa (Cabo Verde)",
+    tipo: "estagio", nivel: ["licenciado", "mestrado"], destino: "mundo",
+    paraQuem: "Licenciatura em Relações Internacionais, Direito, Economia, Comunicação ou Ciência Política e menos de um ano de experiência profissional depois do curso. Português e inglês fluentes; o francês é uma vantagem. Candidatura por email, com CV Europass, carta de apresentação e formulário de candidatura.",
+    apoio: "Bolsa mensal; viagem, visto, seguro e alojamento ficam a teu cargo",
+    duracao: "Até 6 meses: abril a setembro de 2027, ou outubro de 2027 a março de 2028",
+    fecha: "2027-01-15",
+    link: "https://www.eeas.europa.eu/delegations/cabo-verde/trainee-political-press-and-information-section-eu-delegation-cabo-verde_en",
+    revisto: "2026-12-28"
+  },
+  {
     id: "eiffel",
     titulo: "Bolsas France Excellence Eiffel",
     entidade: "Ministério dos Negócios Estrangeiros de França · Campus France",
@@ -819,6 +867,19 @@ const OPORTUNIDADES = [
     revisto: "2026-11-22"
   },
   {
+    id: "embaixadores-cultura",
+    titulo: "Rede de Jovens Embaixadores da Cultura da Comissão Europeia",
+    entidade: "Comissão Europeia, DG Educação, Juventude, Desporto e Cultura",
+    tipo: "evento", nivel: ["licenciatura", "finalista", "licenciado", "mestrado"], destino: "ue",
+    paraQuem: "Jovens dos 18 aos 29 anos com conhecimentos ou experiência na área da cultura. Lê a convocatória completa na página oficial antes de te candidatares.",
+    apoio: "Fazes parte de um grupo de peritos informal que leva a voz dos jovens às decisões da UE na área da cultura.",
+    duracao: "Mandato de três anos, renovável",
+    quando: "Candidatura por email até à meia-noite (hora de Bruxelas) de 4 de janeiro de 2027",
+    fecha: "2027-01-04",
+    link: "https://youth.europa.eu/news/call-applications-join-new-youth-cultural-ambassadors-network_en",
+    revisto: "2026-12-28"
+  },
+  {
     id: "embaixadores-eu-careers",
     titulo: "Embaixador/a EU Careers 2027/28",
     entidade: "EPSO",
@@ -857,10 +918,33 @@ const OPORTUNIDADES = [
     sempreAberto: true,
     link: "https://selection.eu-careers.europa.eu/en/selection-procedure/epso-tests",
     revisto: "2026-11-21"
+  },
+  {
+    id: "mooc-politica-coesao",
+    titulo: "Curso online gratuito sobre a política de coesão da UE (Covering Cohesion Policy in Europe)",
+    entidade: "Comissão Europeia, com seis universidades europeias e duas associações de jornalistas",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Estudantes de Jornalismo, profissionais e qualquer pessoa interessada em assuntos europeus.",
+    apoio: "Gratuito, em todas as línguas oficiais da UE.",
+    duracao: "14 módulos, ao longo de um semestre",
+    sempreAberto: true,
+    link: "https://ec.europa.eu/regional_policy/information-sources/mooc_en",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "data-europa-academy",
+    titulo: "Academia data.europa: formação gratuita em dados abertos",
+    entidade: "Portal Europeu de Dados (data.europa.eu)",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem trabalha com dados abertos ou se interessa pelo tema, incluindo estudantes.",
+    apoio: "Gratuito. Webinars mensais e percursos de aprendizagem ao teu ritmo, com certificado no fim de cada percurso.",
+    duracao: "Ao teu ritmo",
+    sempreAberto: true,
+    link: "https://data.europa.eu/en/academy",
+    revisto: "2026-12-28"
   }
 ];
 
-/* Concursos EPSO previstos (indicativos). Aparecem em "Carreiras na UE". */
 const EPSO_PREVISTOS = [
   { mes: "2027-02", texto: "AST: assistentes de trabalho parlamentar", en: "AST: assistants in parliamentary work" },
   { mes: "2027-04", texto: "AD: segurança, defesa e assuntos internacionais", en: "AD: security, defence and international affairs" },
@@ -902,6 +986,12 @@ const EN_DADOS = {
   "agencias-estagios": { titulo: "Traineeships at EU agencies and bodies (EBA, ECDC, EMA and others)", entidade: "EU agencies and bodies", paraQuem: "Varies by agency.", apoio: "Usually paid.", duracao: "Varies: EMA 10 months, EUDA up to 11, EASA 12, Translation Centre 3 to 12 months" },
   "inov-contacto": { titulo: "INOV Contacto: paid international traineeships", paraQuem: "A completed bachelor's or integrated master's degree, legal residence in Portugal and aged up to 29. You can only take part once.", apoio: "A monthly grant of 2.76 × IAS and a meal allowance. During the phase abroad, also travel, an accommodation allowance and insurance.", duracao: "Varies by edition", quando: "Applications for the 29th edition closed on 16 October 2026. The next edition is announced on the official website." },
   "onu-estagios": { titulo: "United Nations internships", entidade: "UN Secretariat and agencies", paraQuem: "Students or recent graduates. Vacancies are published throughout the year.", apoio: "At the UN Secretariat internships are unpaid; at the agencies it varies.", duracao: "2 to 6 months" },
+  "cdt-estagios": { titulo: "Traineeships at the Translation Centre for the Bodies of the EU (2027/28)", entidade: "Translation Centre for the Bodies of the European Union (Luxembourg)", paraQuem: "A bachelor's degree or higher and nationality of an EU country. There are six places: Croatian, Finnish and Swedish language specialists, language technology, translation workflow and the legal and procurement section. There is no Portuguese language specialist place.", apoio: "See the vacancy notice", duracao: "6 to 12 months, in Luxembourg" },
+  "bce-supervisao-generalista": { titulo: "Banking supervision traineeships at the ECB: generalist profile", entidade: "European Central Bank (Frankfurt)", paraQuem: "EU nationality and a bachelor's degree (or 180 ECTS credits by the closing date) in economics, finance, business administration, political science, international relations, European studies, public administration or a related field, with knowledge of banking, finance or financial regulation. English at C1 and another EU language at B1.", apoio: "€1,170 a month, plus an accommodation allowance", duracao: "6 months, extendable up to 12, starting between April and October 2027" },
+  "bce-supervisao-juridico": { titulo: "Banking supervision traineeships at the ECB: legal profile", entidade: "European Central Bank (Frankfurt)", paraQuem: "EU nationality and a bachelor's degree in law (or 180 ECTS credits by the closing date), with knowledge of banking, finance, banking supervision or financial regulation. English at C1 and another EU language at B1.", apoio: "€1,170 a month, plus an accommodation allowance", duracao: "6 months, extendable up to 12, starting between April and October 2027" },
+  "seae-cabo-verde": { titulo: "Paid traineeships in the Political, Press and Information Section of the EU Delegation to Cabo Verde", entidade: "European External Action Service (Cabo Verde)", paraQuem: "A bachelor's degree in international relations, law, economics, communication or political science, and less than a year of professional experience after graduating. Fluent Portuguese and English; French is an advantage. Apply by email with a Europass CV, a cover letter and the application form.", apoio: "Monthly grant; travel, visa, insurance and accommodation are at your own expense", duracao: "Up to 6 months: April to September 2027, or October 2027 to March 2028" },
+  "mooc-politica-coesao": { titulo: "Free online course on EU cohesion policy (Covering Cohesion Policy in Europe)", entidade: "European Commission, with six European universities and two journalists' associations", paraQuem: "Journalism students, professionals and anyone interested in EU affairs.", apoio: "Free, in all official EU languages.", duracao: "14 modules over one semester" },
+  "data-europa-academy": { titulo: "data.europa academy: free training on open data", entidade: "European Data Portal (data.europa.eu)", paraQuem: "Anyone who works with or is interested in open data, including students.", apoio: "Free. Monthly webinars and self-paced learning paths, with a certificate at the end of each path.", duracao: "At your own pace" },
   "eiffel": { titulo: "France Excellence Eiffel scholarships", entidade: "French Ministry for Europe and Foreign Affairs · Campus France", paraQuem: "International students aged up to 29 (master's) or 35 (PhD). Only the French university can submit the application. Check the rules to see whether EU citizens are eligible.", apoio: "Monthly allowance and other costs (see the rules).", duracao: "12 to 24 months (master's)", quando: "The university sends the application to Campus France by 6 January 2027. Each university has an earlier internal deadline, so contact yours now." },
   "erasmus-mundus": { titulo: "Erasmus Mundus Joint Masters", entidade: "European Commission (EACEA)", paraQuem: "Graduates from all over the world. Each master's has its own rules and dates, and not all of them offer scholarships.", apoio: "€1,400 a month, for up to 24 months", duracao: "1 to 2 years", quando: "Each master's has its own deadline: check it in the catalogue" },
   "fulbright": { titulo: "Fulbright scholarships for Portuguese students", entidade: "Fulbright Commission Portugal (with FCT and other partners)", paraQuem: "Portuguese students, researchers and teachers. There are scholarships for master's degrees, PhDs and research.", apoio: "Varies by scholarship.", duracao: "Varies by scholarship", quando: "Annual call: check the dates on the official website." },
@@ -911,6 +1001,7 @@ const EN_DADOS = {
   "corpo-solidariedade": { titulo: "European Solidarity Corps", entidade: "European Commission", paraQuem: "Young people aged 18 to 30 who live in a participating country. You can volunteer in Portugal or abroad, alone or in a team, in areas such as culture, the environment, health or sport. From 18 to 35, there is also humanitarian aid volunteering in countries outside the EU, with compulsory training.", apoio: "For volunteering: return travel, accommodation, food, insurance and pocket money. You pay nothing to take part.", duracao: "2 weeks to 12 months", passos: ["Register on the European Solidarity Corps portal (from age 17; activities start at 18).", "Apply for opportunities on the portal. Organisations can also contact you if your profile interests them.", "Note: registering does not guarantee a place.", "You can volunteer individually (usually 2 to 12 months), in a team (2 weeks to 2 months) or set up a solidarity project in your country with a group of at least five young people (2 to 12 months, with €630 a month for the project).", "At the end of your volunteering you receive a Youthpass certificate."], gestao: "Erasmus+ Youth/Sport and European Solidarity Corps National Agency, in Braga.", aviso: "The current programme (2021 to 2027) no longer includes traineeships or jobs." },
   "unv": { titulo: "United Nations Volunteers (UNV)", entidade: "UN Volunteers programme", paraQuem: "There are onsite and online assignments, including assignments for young people (UN Youth Volunteers).", apoio: "Living allowance for onsite assignments.", duracao: "Varies" },
   "eye-2027": { titulo: "European Youth Event 2027 (Strasbourg)", entidade: "European Parliament", paraQuem: "Young people aged 16 to 30. The event takes place on 18 and 19 June 2027 in Strasbourg.", apoio: "Free to attend. Travel and accommodation are at your own expense.", duracao: "2 days", quando: "Individual registration opens in February 2027" },
+  "embaixadores-cultura": { titulo: "European Commission Youth Cultural Ambassadors Network", entidade: "European Commission, DG Education, Youth, Sport and Culture", paraQuem: "Young people aged 18 to 29 with expertise or experience in culture. Read the full call for applications on the official page before you apply.", apoio: "You join an informal expert group that brings young people's voices into EU decision-making on culture.", duracao: "Renewable three-year mandate", quando: "Apply by email by midnight (Brussels time) on 4 January 2027" },
   "embaixadores-eu-careers": { titulo: "EU Careers Ambassador 2027/28", paraQuem: "Students at participating universities, with EU citizenship and fluent English. Compulsory training in October 2027; the term runs from October 2027 to September 2028.", apoio: "Training from EPSO and experience in institutional communication.", duracao: "1 academic year", quando: "Selection expected in February and March 2027" },
   "eu-academy": { titulo: "EU Academy: free EU courses", entidade: "European Commission", paraQuem: "Anyone. Courses on EU policies, languages, digital skills and more.", aviso: "Updated 24/11/2026: the European Commission has disabled public access to the platform following a cybersecurity incident involving users' personal data. If you have an account, watch out for suspicious emails or messages and do not share personal information with new contacts. Reopening is planned for 14 January 2027, on a new platform where you will need to create a new account.", apoio: "Free, with badges when you complete courses.", duracao: "At your own pace" },
   "epso-preparacao": { titulo: "Preparing for EPSO tests", paraQuem: "Anyone preparing for a competition or a contract staff selection.", apoio: "Sample tests, tutorial videos and the Epsy AI assistant, all free of charge.", duracao: "At your own pace" },
@@ -942,4 +1033,4 @@ const EN_DADOS = {
   "entsoe-estagio-juridico": { titulo: "Energy law internship at ENTSO-E", entidade: "ENTSO-E, European Network of Transmission System Operators for Electricity (Brussels)", paraQuem: "Full-time law students, preferably focused on EU or energy law, with an internship agreement from the university and health insurance. EU citizenship or a residence permit. Excellent English.", apoio: "Up to €700 a month towards relocation costs", duracao: "At least 5 months" },
 };
 
-const ULTIMA_ATUALIZACAO = "2026-12-15";
+const ULTIMA_ATUALIZACAO = "2026-12-28";
