@@ -240,3 +240,10 @@ a.lang-op { display: inline-block; text-decoration: none; }
 .ficha { scroll-margin-top: 90px; }
 .ficha:focus { outline: 2px solid var(--ouro); outline-offset: 3px; }
 @media (max-width: 760px) { .destaque-grelha { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem .9rem; } .mini strong { font-size: .97rem; } }
+
+/* pesquisa e newsletter */
+.selects .procura { flex: 1 1 240px; }
+.selects .procura input { font: inherit; width: 100%; box-sizing: border-box; background: var(--noite-3); color: var(--creme); border: 1px solid rgba(243,237,225,.25); border-radius: 12px; padding: .6rem .8rem; color-scheme: dark; }
+.novidades { padding: clamp(2.5rem, 5vw, 4rem) 0; }
+.novidades-in { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; flex-wrap: wrap; }
+.novidades-in .intro { margin-bottom: 0; }

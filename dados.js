@@ -1008,6 +1008,43 @@ const OPORTUNIDADES = [
     revisto: "2026-12-28"
   },
   {
+    id: "elements-of-ai",
+    titulo: "Elements of AI: introdução à inteligência artificial",
+    entidade: "Universidade de Helsínquia e MinnaLearn",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem quer perceber o que é a inteligência artificial, o que pode e não pode fazer e como vai afetar o trabalho e o dia a dia.",
+    apoio: "Curso de introdução gratuito, com teoria e exercícios práticos. Há um site em português, mas a versão mais atualizada está no site global.",
+    duracao: "Ao teu ritmo",
+    sempreAberto: true,
+    link: "https://www.elementsofai.com/",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "ethics-of-ai",
+    titulo: "Ethics of AI: ética da inteligência artificial",
+    entidade: "Universidade de Helsínquia",
+    tipo: "curso", nivel: ["todos"], destino: "online",
+    paraQuem: "Quem se interessa pelos aspetos éticos da inteligência artificial. O curso é em inglês.",
+    apoio: "Curso gratuito, com certificado para quem o conclui. Vale 2 ECTS, mas para receberes os créditos tens de te inscrever na Universidade Aberta de Helsínquia.",
+    duracao: "Consulta a página do curso",
+    sempreAberto: true,
+    link: "https://ethics-of-ai.mooc.fi/",
+    revisto: "2026-12-28"
+  },
+  {
+    id: "hansen-leadership-institute",
+    titulo: "Hansen Leadership Institute 2027: três semanas em San Diego",
+    entidade: "Hansen Leadership Institute, Universidade de San Diego (Estados Unidos)",
+    tipo: "bolsa", nivel: ["licenciatura", "finalista", "licenciado", "mestrado"], destino: "eua",
+    paraQuem: "Jovens que tenham entre 20 e 25 anos a 1 de julho de 2027 e pelo menos um ano de ensino superior concluído. Se já não estudas, tens de ter terminado o curso em 2025 ou 2026. Um professor confirma o teu nível de inglês.",
+    apoio: "Programa de liderança, mediação e cooperação internacional com tudo pago: viagem internacional, alojamento e alimentação. Só pagas o passaporte e as despesas pessoais.",
+    duracao: "3 semanas",
+    quando: "Candidaturas internacionais, com as referências incluídas, até 15 de janeiro de 2027 às 23h55 (hora do Pacífico)",
+    fecha: "2027-01-15",
+    link: "https://hansenleadershipinstitute.org/faq/",
+    revisto: "2026-12-28"
+  },
+  {
     id: "harvard-cursos-gratuitos",
     titulo: "Cursos online gratuitos da Universidade de Harvard",
     entidade: "Harvard University",
@@ -1288,6 +1325,9 @@ const FOTOS = {
   "la28-voluntariado": "1794356246392-eddc62dccb2f",
   "intercambios-juvenis": "1755396394634-6d3cfb0ea765",
   "upenn-ingles-carreira": "1698047681432-006d2449c631",
+  "elements-of-ai": "1706533893956-e1369652d108",
+  "ethics-of-ai": "1634219848983-61999db64b89",
+  "hansen-leadership-institute": "1612301738481-cb439dcf3c05",
   "harvard-cursos-gratuitos": "1779111718029-74f262657398"
 };
 
@@ -1314,6 +1354,9 @@ const EN_DADOS = {
   "la28-voluntariado": { titulo: "Volunteering at the Los Angeles 2028 Olympic and Paralympic Games", entidade: "LA28, the Games organising committee", paraQuem: "People aged 18 or over with good English (reading and writing). You do not need to be a US citizen or a California resident. You must be available for at least 10 shifts of around eight hours.", apoio: "Training for your role. Volunteering is unpaid, and costs such as travel and accommodation are at your own expense.", duracao: "At least 10 shifts, between March and August 2028 (Olympics) or between August and September 2028 (Paralympics)", quando: "Applications are open. The organisers will give at least seven days' notice before they close." },
   "intercambios-juvenis": { titulo: "Erasmus+ youth exchanges", entidade: "European Commission · youth organisations", paraQuem: "Young people aged 13 to 30. To lead a group, you must be at least 18.", apoio: "A grant helps to pay for travel and activity costs. At the end, you receive a Youthpass certificate.", duracao: "5 to 21 days, not counting travel", quando: "You cannot apply on your own: you take part through a youth organisation or an informal group of young people. The National Agency in your country can guide you." },
   "upenn-ingles-carreira": { titulo: "English for Career Development: online course from the University of Pennsylvania", entidade: "University of Pennsylvania, on Coursera (funded by the US Department of State)", paraQuem: "Non-native speakers who want to improve their CV, cover letter and interviews in English. The course follows the job application process used in the United States.", apoio: "The full course is free without a certificate. The certificate is paid, but you can ask Coursera for financial aid.", duracao: "At your own pace" },
+  "elements-of-ai": { titulo: "Elements of AI: an introduction to artificial intelligence", entidade: "University of Helsinki and MinnaLearn", paraQuem: "Anyone who wants to understand what artificial intelligence is, what it can and cannot do, and how it will affect work and daily life.", apoio: "Free introductory course with theory and practical exercises. There is a website in Portuguese, but the most up-to-date version is on the global website.", duracao: "At your own pace" },
+  "ethics-of-ai": { titulo: "Ethics of AI", entidade: "University of Helsinki", paraQuem: "Anyone interested in the ethical aspects of artificial intelligence. The course is in English.", apoio: "Free course, with a certificate for everyone who completes it. It is worth 2 ECTS credits, but you must enrol at the University of Helsinki's Open University to receive them.", duracao: "See the course page" },
+  "hansen-leadership-institute": { titulo: "Hansen Leadership Institute 2027: three weeks in San Diego", entidade: "Hansen Leadership Institute, University of San Diego (United States)", paraQuem: "Young people aged 20 to 25 on 1 July 2027 who have completed at least one year of higher education. If you are no longer studying, you must have graduated in 2025 or 2026. An academic referee confirms your level of English.", apoio: "A programme on leadership, mediation and international cooperation with everything paid for: international airfare, accommodation and meals. You only pay for your passport and personal spending.", duracao: "3 weeks", quando: "International applications, including references, are due by 15 January 2027 at 23:55 (Pacific Time)" },
   "harvard-cursos-gratuitos": { titulo: "Free online courses from Harvard University", entidade: "Harvard University", paraQuem: "Anyone who wants to learn in English about areas such as artificial intelligence, social sciences, the humanities, programming or business.", apoio: "The catalogue has a filter that shows only the free courses. Check each course page to see what is included.", duracao: "Varies by course" },
   "saa-estagio": { titulo: "EU public affairs and communication internship at the Society of Audiovisual Authors (SAA)", entidade: "Society of Audiovisual Authors (Brussels)", paraQuem: "Master's students in political science, European studies, media or communication, with an internship agreement from the university. Interest in copyright, AI and EU policy. Excellent written English.", apoio: "€600 a month", duracao: "5 months (1 March to 30 July 2027)" },
   "tjue-juristas-ad7": { titulo: "Lawyer-linguists (AD 7) at the Court of Justice of the EU", entidade: "EPSO · Court of Justice of the EU (Luxembourg)", paraQuem: "Law degree. Target languages: BG, DE, EL, ES, GA, MT, NL and RO (Portuguese is not included).", apoio: "Permanent post as an EU official (grade AD 7).", duracao: "Career" },
